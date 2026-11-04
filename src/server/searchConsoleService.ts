@@ -43,7 +43,10 @@ class SearchConsoleAutoService {
    * Generates enhanced Google-compliant sitemap XML with active manual articles
    */
   public generateEnhancedSitemapXml(): string {
-    const todayStr = new Date().toISOString().split("T")[0];
+    const now = new Date();
+    const kst = new Date(now.getTime() + (9 * 60 + now.getTimezoneOffset()) * 60000);
+    const todayStr = kst.toISOString().split("T")[0];
+    const timeStr = `${String(kst.getHours()).padStart(2, "0")}:${String(kst.getMinutes()).padStart(2, "0")}`;
     const subpages = ["about", "contact", "privacy"];
 
     let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
@@ -60,8 +63,8 @@ class SearchConsoleAutoService {
       xml += `  <url>\n    <loc>${SITE_URL}/${page}</loc>\n    <lastmod>${todayStr}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
     }
 
-    // 4. Currently Active Manual Articles
-    const activeArticles = getActiveManualArticles(todayStr);
+    // 4. Currently Active Manual Articles (Filtered by Date and Distributed Publish Time)
+    const activeArticles = getActiveManualArticles(todayStr, timeStr);
     for (const a of activeArticles) {
       const postDate = a.publishedAt || todayStr;
       xml += `  <url>\n    <loc>${SITE_URL}/post/${encodeURIComponent(a.slug)}</loc>\n    <lastmod>${postDate}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.85</priority>\n  </url>\n`;
@@ -125,8 +128,11 @@ class SearchConsoleAutoService {
    * Submits active post URLs to IndexNow (Bing, Naver, Yandex, Seznam)
    */
   public async submitIndexNow(): Promise<{ status: number | string; ok: boolean; submittedUrls: number }> {
-    const todayStr = new Date().toISOString().split("T")[0];
-    const activeArticles = getActiveManualArticles(todayStr);
+    const now = new Date();
+    const kst = new Date(now.getTime() + (9 * 60 + now.getTimezoneOffset()) * 60000);
+    const todayStr = kst.toISOString().split("T")[0];
+    const timeStr = `${String(kst.getHours()).padStart(2, "0")}:${String(kst.getMinutes()).padStart(2, "0")}`;
+    const activeArticles = getActiveManualArticles(todayStr, timeStr);
     const targetUrls: string[] = [
       `${SITE_URL}/`,
       `${SITE_URL}/category/manual`,
@@ -220,8 +226,11 @@ class SearchConsoleAutoService {
    * Returns current internal state for silent diagnostics
    */
   public getDiagnostics(): GscStatus {
-    const todayStr = new Date().toISOString().split("T")[0];
-    const activeArticles = getActiveManualArticles(todayStr);
+    const now = new Date();
+    const kst = new Date(now.getTime() + (9 * 60 + now.getTimezoneOffset()) * 60000);
+    const todayStr = kst.toISOString().split("T")[0];
+    const timeStr = `${String(kst.getHours()).padStart(2, "0")}:${String(kst.getMinutes()).padStart(2, "0")}`;
+    const activeArticles = getActiveManualArticles(todayStr, timeStr);
     const totalSitemapUrls = 1 + 1 + 3 + activeArticles.length; // Home + Category + 3 Subpages + Active Manual Articles
     return {
       service: "Google Search Console & Search Engine Auto-Indexer",

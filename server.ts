@@ -38,11 +38,14 @@ app.use((req, res, next) => {
 });
 
 // ==========================================
-// [자동 예약 발행 연동 정적 매뉴얼 포스트 관리 체계]
+// [자동 예약 발행 연동 정적 매뉴얼 포스트 관리 체계 (한국 표준시 KST 1일 1포스팅 자동화)]
 // ==========================================
 function getActivePostsList(): ManualArticle[] {
-  const todayStr = new Date().toISOString().split("T")[0];
-  return getActiveManualArticles(todayStr);
+  const now = new Date();
+  const kst = new Date(now.getTime() + (9 * 60 + now.getTimezoneOffset()) * 60000);
+  const todayStr = kst.toISOString().split("T")[0];
+  const timeStr = `${String(kst.getHours()).padStart(2, "0")}:${String(kst.getMinutes()).padStart(2, "0")}`;
+  return getActiveManualArticles(todayStr, timeStr);
 }
 
 

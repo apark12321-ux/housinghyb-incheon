@@ -1,4 +1,4 @@
-import { ManualArticle, ALL_MANUAL_ARTICLES, getActiveManualArticles, getManualArticleBySlug, MANUAL_CATEGORY } from "../data/manual-articles";
+import { ManualArticle, ALL_MANUAL_ARTICLES, getActiveManualArticles, getManualArticleBySlug, getArticlePublishTime, MANUAL_CATEGORY } from "../data/manual-articles";
 import { slugify } from "../types";
 
 export interface ServerSideMeta {
@@ -200,7 +200,7 @@ export function getServerSideProps(
                 ${htmlEscape(targetArticle.title)}
               </h1>
               <div class="flex flex-wrap items-center gap-3 text-xs sm:text-sm text-slate-500 font-mono">
-                <span>발행: ${targetArticle.publishedAt}</span>
+                <span>발행일시: ${targetArticle.publishedAt} ${targetArticle.publishedTime || getArticlePublishTime(targetArticle.id, 0)}</span>
                 <span>·</span>
                 <span>작성: ${htmlEscape(targetArticle.author)}</span>
                 <span>·</span>
@@ -292,7 +292,7 @@ export function getServerSideProps(
         <li class="bg-white border border-slate-200 rounded-xl p-5 hover:border-blue-400 transition-colors shadow-sm">
           <a href="/post/${encodeURIComponent(a.slug)}" class="block group">
             <div class="flex items-center gap-2 text-xs font-mono text-slate-400 mb-2">
-              <time datetime="${a.publishedAt}">${a.publishedAt}</time>
+              <time datetime="${a.publishedAt}T${a.publishedTime || getArticlePublishTime(a.id, 0)}:00+09:00">${a.publishedAt} ${a.publishedTime || getArticlePublishTime(a.id, 0)}</time>
               <span>·</span>
               <span>${htmlEscape(a.author)}</span>
               <span>·</span>
@@ -696,7 +696,7 @@ export function getServerSideProps(
       <article class="bg-white border border-slate-200 rounded-xl p-5 hover:border-blue-400 transition-colors shadow-sm">
         <a href="/post/${encodeURIComponent(a.slug)}" class="block group">
           <div class="flex items-center gap-2 text-xs font-mono text-slate-400 mb-2">
-            <time datetime="${a.publishedAt}">${a.publishedAt}</time>
+            <time datetime="${a.publishedAt}T${a.publishedTime || getArticlePublishTime(a.id, 0)}:00+09:00">${a.publishedAt} ${a.publishedTime || getArticlePublishTime(a.id, 0)}</time>
             <span>·</span>
             <span>${htmlEscape(a.author)}</span>
             <span>·</span>
