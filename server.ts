@@ -732,9 +732,9 @@ async function startServer() {
 
       // 구글 검색엔진 색인 표준화: ID 형태나 비표준 슬러그로 진입 시 표준 URL로 301 영구 리디렉션
       if (ssrProps.pageType === "post" && ssrProps.article) {
-        const canonicalSlug = slugify(ssrProps.article.title);
+        const canonicalSlug = ssrProps.article.slug;
         const currentSlug = decodeURIComponent(req.path.replace(/^\/post\//, "").replace(/\/$/, ""));
-        if (currentSlug && currentSlug !== canonicalSlug) {
+        if (currentSlug && currentSlug !== canonicalSlug && currentSlug !== slugify(ssrProps.article.title)) {
           return res.redirect(301, `/post/${encodeURIComponent(canonicalSlug)}`);
         }
       }
