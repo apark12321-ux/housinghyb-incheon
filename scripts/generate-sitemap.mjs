@@ -1,42 +1,16 @@
-/**
- * 빌드 후 dist/sitemap.xml과 dist/robots.txt를 자동 생성.
- * MOCK_POSTS(constants.ts)를 읽어 slug 기반 URL을 만든다.
- *
- * 사용: package.json의 build 스크립트 뒤에 `&& node scripts/generate-sitemap.mjs` 추가.
- */
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from "fs";
+import { writeFileSync, existsSync, mkdirSync } from "fs";
 import { fileURLToPath } from "url";
 import { dirname, resolve } from "path";
-import { POSTS } from "../src/data/posts.ts";
+import { getActiveManualArticles } from "../src/data/manual-articles.ts";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
 const DIST = resolve(ROOT, "dist");
+const PUBLIC = resolve(ROOT, "public");
 const SITE_URL = "https://zip9.kr";
-const CATEGORIES = ["청약-분양", "전월세", "이사-인테리어", "대출-금융"];
-
-function slugify(title) {
-  if (!title) return "";
-  return title
-    .trim()
-    .toLowerCase()
-    .replace(/[\s_:\-\+·\.\?,\!\[\]\(\)"']/g, "-")
-    .replace(/[^\w\uAC00-\uD7A3\-]/g, "")
-    .replace(/-+/g, "-")
-    .replace(/^-+|-+$/g, "");
-}
-
-// POSTS 리스트 반환 (고정 정적 POSTS)
-function loadPosts() {
-  return [...POSTS].sort((a, b) => {
-    const dateA = `${a.date || ""} ${a.time || "00:00:00"}`;
-    const dateB = `${b.date || ""} ${b.time || "00:00:00"}`;
-    return dateB.localeCompare(dateA);
-  });
-}
 
 function xmlEscape(s) {
-  return s
+  return String(s || "")
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
@@ -44,94 +18,45 @@ function xmlEscape(s) {
     .replace(/'/g, "&apos;");
 }
 
-function buildSitemap(posts) {
-  const today = new Date().toISOString().slice(0, 10);
-  const urls = [];
+function buildSitemap(articles) {
+  const latestDate = articles[0]?.publishedAt || new Date().toISOString().slice(0, 10);
+  const urls = [
+    { loc: `${SITE_URL}/`, lastmod: latestDate, priority: "1.0" },
+    { loc: `${SITE_URL}/category/moving`, lastmod: latestDate, priority: "0.8" },
+    { loc: `${SITE_URL}/category/homecare`, lastmod: latestDate, priority: "0.8" },
+    { loc: `${SITE_URL}/about`, lastmod: latestDate, priority: "0.5" },
+    { loc: `${SITE_URL}/contact`, lastmod: latestDate, priority: "0.5" },
+    { loc: `${SITE_URL}/privacy`, lastmod: latestDate, priority: "0.5" },
+  ];
 
-  urls.push({ loc: `${SITE_URL}/`, lastmod: today, changefreq: "daily", priority: "1.0" });
-  urls.push({ loc: `${SITE_URL}/toolkit`, lastmod: today, changefreq: "weekly", priority: "0.9" });
-  urls.push({ loc: `${SITE_URL}/about`, lastmod: today, changefreq: "monthly", priority: "0.6" });
-  urls.push({ loc: `${SITE_URL}/announcement`, lastmod: today, changefreq: "weekly", priority: "0.5" });
-  urls.push({ loc: `${SITE_URL}/terms`, lastmod: today, changefreq: "yearly", priority: "0.3" });
-  urls.push({ loc: `${SITE_URL}/privacy`, lastmod: today, changefreq: "yearly", priority: "0.3" });
-  urls.push({ loc: `${SITE_URL}/disclaimer`, lastmod: today, changefreq: "yearly", priority: "0.3" });
-
-  for (const cat of CATEGORIES) {
+  for (const a of articles) {
     urls.push({
-      loc: `${SITE_URL}/category/${encodeURIComponent(cat)}`,
-      lastmod: today,
-      changefreq: "weekly",
-      priority: "0.8",
-    });
-  }
-
-  for (const p of posts) {
-    const slug = slugify(p.title) || p.id;
-    urls.push({
-      loc: `${SITE_URL}/post/${encodeURIComponent(slug)}`,
-      lastmod: p.date || today,
-      changefreq: "monthly",
-      priority: "0.85",
-      image: p.image || "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=800",
-      imageTitle: p.title || ""
+      loc: `${SITE_URL}/post/${encodeURIComponent(a.slug)}`,
+      lastmod: a.publishedAt || latestDate,
+      priority: "0.9",
     });
   }
 
   const body = urls
-    .map((u) => {
-      let item = `  <url>\n    <loc>${xmlEscape(u.loc)}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n    <changefreq>${u.changefreq}</changefreq>\n    <priority>${u.priority}</priority>`;
-      if (u.image) {
-        item += `\n    <image:image>\n      <image:loc>${xmlEscape(u.image)}</image:loc>\n      <image:title>${xmlEscape(u.imageTitle)}</image:title>\n    </image:image>`;
-      }
-      item += `\n  </url>`;
-      return item;
-    })
+    .map(
+      (u) =>
+        `  <url>\n    <loc>${xmlEscape(u.loc)}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n    <priority>${u.priority}</priority>\n  </url>`
+    )
     .join("\n");
 
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${body}\n</urlset>\n`;
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${body}\n</urlset>\n`;
 }
 
 function buildRobots() {
-  return `# 하우징허브 (HousingHub) robots.txt
-# Site: ${SITE_URL}
-
-User-agent: *
-Allow: /
-Disallow: /api/
-
-# Google AdSense 크롤러 명시 허용
-User-agent: Mediapartners-Google
-Allow: /
-
-# Google AdsBot
-User-agent: AdsBot-Google
-Allow: /
-
-# 일반 검색 봇
-User-agent: Googlebot
-Allow: /
-
-User-agent: Yeti
-Allow: /
-
-User-agent: Daum
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-Sitemap: ${SITE_URL}/sitemap.xml
-Sitemap: ${SITE_URL}/rss.xml
-`;
+  return `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE_URL}/sitemap.xml\n`;
 }
 
 function main() {
   if (!existsSync(DIST)) mkdirSync(DIST, { recursive: true });
-  const PUBLIC = resolve(ROOT, "public");
   if (!existsSync(PUBLIC)) mkdirSync(PUBLIC, { recursive: true });
 
-  const posts = loadPosts();
-  const sitemapXml = buildSitemap(posts);
+  const articles = getActiveManualArticles();
+  const sitemapXml = buildSitemap(articles);
   const robotsTxt = buildRobots();
 
   writeFileSync(resolve(DIST, "sitemap.xml"), sitemapXml, "utf8");
@@ -139,7 +64,7 @@ function main() {
   writeFileSync(resolve(PUBLIC, "sitemap.xml"), sitemapXml, "utf8");
   writeFileSync(resolve(PUBLIC, "robots.txt"), robotsTxt, "utf8");
 
-  console.log(`[sitemap] generated for ${posts.length} posts → dist/ & public/ (sitemap.xml, robots.txt)`);
+  console.log(`[sitemap] generated for ${articles.length} posts -> dist/ & public/`);
 }
 
 main();

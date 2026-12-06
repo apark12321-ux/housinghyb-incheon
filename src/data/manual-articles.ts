@@ -2,28 +2,28 @@ export interface ManualArticle {
   id: string;
   slug: string;
   title: string;
-  category: "이사·홈케어 매뉴얼";
+  category: "이사 기록" | "집 관리 메모";
   author: string;
   date: string;
   publishedAt: string; // YYYY-MM-DD
-  publishedTime?: string; // HH:mm (자연스러운 1일 1포스팅 분산 발행 시각)
+  publishedTime?: string; // HH:mm
   readTime: string;
-  summary: string[]; // 3-line summary
-  content: string; // Full semantic HTML: h2, h3, p, table, ul, ol, dl FAQ. NO <img>, NO <a>
+  summary: string[];
+  content: string;
   faq: { q: string; a: string }[];
 }
 
-export const MANUAL_CATEGORY = "이사·홈케어 매뉴얼" as const;
+export const MANUAL_CATEGORY = "생활 기록" as const;
 
 export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-00",
     slug: "moving-ladder-truck-vs-elevator-guide",
-    title: "포장이사 사다리차 vs 엘리베이터 선택 기준 및 비용 절감 매뉴얼: 1인 가구·신혼부부 필독",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "포장이사 사다리차 vs 엘리베이터, 어떤 기준으로 골라야 할까",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-09-12",
+    publishedAt: "2026-09-12",
     readTime: "8분",
     summary: [
       "사다리차 작업은 진입로 폭 4m 확보, 지상 화단 및 고압 전선 장애물 유무, 지하주차장 상부 하중 지지 규정 여부를 반드시 사전에 점검해야 현장 작업 중단을 예방할 수 있습니다.",
@@ -149,11 +149,11 @@ export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-01",
     slug: "moving-estimate-contract-checklist",
-    title: "포장이사 업체 견적 비교 및 계약 전 서면 특약 점검 매뉴얼",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "포장이사 견적 비교할 때 계약서에 꼭 넣어야 할 특약 정리",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-09-15",
+    publishedAt: "2026-09-15",
     readTime: "7분",
     summary: [
       "방문 견적 시 사다리차 사용 여부, 작업 인원 구성(전문 패커 및 주방 헬퍼 수), 에어컨 분해 및 재설치 포함 여부를 서면으로 특정해야 합니다.",
@@ -264,11 +264,11 @@ export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-02",
     slug: "utility-bill-settlement-procedure",
-    title: "이사 전후 공과금 정산 및 자동이체 해지 실무 절차서",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "이사 당일 전기·가스·수도 공과금 정산과 자동이체 해지 순서",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-09-18",
+    publishedAt: "2026-09-18",
     readTime: "6분",
     summary: [
       "이사 당일 아침 전기, 도시가스, 수도 계량기의 최종 수치를 계량기 명판과 함께 스마트폰으로 정밀 촬영하여 수치 분쟁을 방지해야 합니다.",
@@ -361,11 +361,11 @@ export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-03",
     slug: "move-in-cleaning-diy-sequence",
-    title: "입주 청소 셀프 시공 순서 및 공간별 약품 사용 매뉴얼",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "셀프 입주 청소 순서와 공간별 세제 사용법 정리",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-09-21",
+    publishedAt: "2026-09-21",
     readTime: "7분",
     summary: [
       "청소는 '위에서 아래로, 안쪽에서 바깥쪽으로, 건식에서 습식으로' 진행하는 3대 물리적 공학 원칙을 엄격히 준수해야 재오염을 차단할 수 있습니다.",
@@ -461,11 +461,11 @@ export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-04",
     slug: "furniture-appliance-packing-guide",
-    title: "이사 당일 가구 및 대형 가전 운반 중 파손 방지 포장 가이드",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "이사할 때 가구·대형 가전 긁힘과 파손 줄이는 포장 요령",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-09-24",
+    publishedAt: "2026-09-24",
     readTime: "7분",
     summary: [
       "드럼세탁기는 운반 전 드럼통 진동 파손을 방지하는 후면 고정 볼트(스파이더 고정 장치) 4개를 필히 체결해야 모터 축 손상을 방지할 수 있습니다.",
@@ -558,11 +558,11 @@ export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-05",
     slug: "bulky-waste-disposal-application",
-    title: "아파트 입주 시 폐기물 배출 및 대형 쓰레기 스티커 신청 절차",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "이사 전 대형 폐기물 스티커 발급과 가구 버리는 방법",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-09-27",
+    publishedAt: "2026-09-27",
     readTime: "6분",
     summary: [
       "가구, 매트리스, 자전거 등 대형 생활 폐기물은 관할 구청 홈페이지 또는 지자체 공식 모바일 앱(빼기/여기로)을 통해 온라인 신고필증을 발급받아 부착 배출해야 합니다.",
@@ -661,11 +661,11 @@ export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-06",
     slug: "bathroom-tile-mold-removal",
-    title: "화장실 타일 줄눈 곰팡이 제거 및 친환경 홈케어 실무",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "화장실 타일 줄눈 곰팡이 제거하고 다시 안 생기게 관리하는 법",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-09-30",
+    publishedAt: "2026-09-30",
     readTime: "6분",
     summary: [
       "욕실 타일 백시멘트 줄눈에 서식하는 클라도스포리움 등 진균류는 단순 솔질로 제거되지 않으므로 유효 염소 성분의 산화 분해 방식이 필요합니다.",
@@ -769,11 +769,11 @@ export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-07",
     slug: "kitchen-sink-drain-trap-replacement",
-    title: "주방 싱크대 배수구 악취 차단 및 트랩 교체 DIY 매뉴얼",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "주방 싱크대 배수구 냄새 잡는 트랩 교체와 배관 청소",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-10-03",
+    publishedAt: "2026-10-03",
     readTime: "7분",
     summary: [
       "싱크대 하부 악취의 90%는 노후된 PVC 주름관 내부의 음식물 슬러지 부패와 바닥 배수관 접속부 캡의 틈새 이격에서 발생합니다.",
@@ -870,11 +870,11 @@ export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-08",
     slug: "wallpaper-damage-repair-guide",
-    title: "벽지 훼손 부위별 부분 보수 및 실크 벽지 스크래치 복원법",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "찢어지거나 긁힌 실크 벽지, 티 안 나게 부분 보수하는 방법",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-10-06",
+    publishedAt: "2026-10-06",
     readTime: "6분",
     summary: [
       "벽지 손상은 재질에 따라 합지(종이)와 실크(PVC 코팅)로 구분하여 각각 전용 접착제(지물용 본드 vs 친환경 수성 실리콘)를 적용해야 합니다.",
@@ -972,11 +972,11 @@ export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-09",
     slug: "heat-recovery-ventilator-filter-maintenance",
-    title: "환기 시스템 필터 교체 주기 및 전열교환기 점검 매뉴얼",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "아파트 전열교환기 환기 필터 교체 주기와 직접 가는 법",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-10-09",
+    publishedAt: "2026-10-09",
     readTime: "7분",
     summary: [
       "2006년 이후 사업승인 100세대 이상 공동주택에 의무 설치된 전열교환기(환기장치)는 창문을 열지 않고도 실내 이산화탄소를 배출하는 기계환기 설비입니다.",
@@ -1071,11 +1071,11 @@ export const MANUAL_ARTICLES: ManualArticle[] = [
   {
     id: "manual-10",
     slug: "postal-address-batch-change-service",
-    title: "이사 후 우편물 주소 일괄 변경 서비스 신청 및 활용법",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-20",
-    publishedAt: "2026-10-20",
+    title: "이사 후 우편물 주소 한 번에 변경하는 서비스 신청 방법",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-10-12",
+    publishedAt: "2026-10-12",
     readTime: "6분",
     summary: [
       "전입신고 직후 인터넷우체국 '주거이전 우편물 전송 서비스'를 신청하면 구주소로 발송된 종이 우편물이 신주소로 최대 3개월간 무료 자동 배송됩니다.",
@@ -1175,11 +1175,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-11",
     slug: "washing-machine-tub-cleaning-checklist",
-    title: "세탁기 통살균 청소 주기 및 분해 세척 점검 체크리스트",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-21",
-    publishedAt: "2026-10-21",
+    title: "세탁기 통살균 청소 주기와 분해 세척이 필요한 시점 확인",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-10-15",
+    publishedAt: "2026-10-15",
     readTime: "7분",
     summary: [
       "세탁조 외벽과 워터밸런서 후면에는 세제 찌꺼기와 곰팡이가 퇴적되므로 월 1회 산소계 세탁조 클리너를 이용한 60도 온수 무부하 통살균이 필수적입니다.",
@@ -1264,11 +1264,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-12",
     slug: "small-moving-truck-tonnage-guide",
-    title: "원룸 및 소형 주택 셀프 이사 차량(용달) 톤수 선택 가이드",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-22",
-    publishedAt: "2026-10-22",
+    title: "원룸·소형 자취방 셀프 이사할 때 용달 차량 톤수 고르기",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-10-18",
+    publishedAt: "2026-10-18",
     readTime: "7분",
     summary: [
       "1인 원룸 이사는 잔짐 박스 개수와 대형 가전 유무에 따라 다마스(라보), 1톤 카고 트럭, 1톤 탑차를 정확히 구분해 배차해야 추가 운임을 막습니다.",
@@ -1362,11 +1362,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-13",
     slug: "air-conditioner-relocation-cost-breakdown",
-    title: "에어컨 이전 설치 비용 항목 및 냉매 가스 주입 점검 실무",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-23",
-    publishedAt: "2026-10-23",
+    title: "에어컨 이전 설치 비용 항목과 냉매 가스 보충 확인법",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-10-21",
+    publishedAt: "2026-10-21",
     readTime: "7분",
     summary: [
       "에어컨 철거 시 실외기 밸브를 잠그고 냉매를 실외기로 모으는 '펌프다운(Pump Down)' 공정을 거쳐야 냉매 누출과 오일 오염을 방지합니다.",
@@ -1461,9 +1461,9 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-14",
     slug: "indoor-humidity-condensation-prevention",
-    title: "실내 습도 관리 및 결로 방지를 위한 단열 필름 시공법",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
+    title: "겨울철 창문 결로 줄이는 실내 습도 관리와 단열 필름 붙이기",
+    category: "집 관리 메모",
+    author: "집구",
     date: "2026-10-24",
     publishedAt: "2026-10-24",
     readTime: "7분",
@@ -1559,11 +1559,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-15",
     slug: "flooring-scratch-dent-restoration",
-    title: "바닥재(강마루·강화마루·장판) 찍힘 복원 및 유지관리 요령",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-25",
-    publishedAt: "2026-10-25",
+    title: "강마루·강화마루·장판 찍힘 자국 셀프 복원과 평소 관리",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-10-27",
+    publishedAt: "2026-10-27",
     readTime: "7분",
     summary: [
       "주거용 바닥재는 접착식 강마루, 클릭 결합식 강화마루, 시트형 장판(PVC)으로 나뉘며 표면 손상 복원 방법이 완전히 상이합니다.",
@@ -1656,11 +1656,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-16",
     slug: "interfloor-noise-prevention-mat-comparison",
-    title: "아파트 층간소음 방지 매트 종류별 충격 흡수율 비교 분석",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-26",
-    publishedAt: "2026-10-26",
+    title: "아파트 층간소음 방지 매트 종류별 특징과 고르는 기준",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-10-30",
+    publishedAt: "2026-10-30",
     readTime: "7분",
     summary: [
       "층간소음은 주파수 특성에 따라 경량 충격음(물건 낙하, 의자 긁힘)과 중량 충격음(아이들 뜀박질, 발망치 충격)으로 나뉘며 슬래브 공진 방지를 위해 고밀도 완충재가 필수적입니다.",
@@ -1780,11 +1780,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-17",
     slug: "fine-screen-mesh-diy-replacement",
-    title: "미세방충망 자가 교체 순서 및 고무 가스켓 규격 선정법",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-27",
-    publishedAt: "2026-10-27",
+    title: "미세방충망 셀프 교체 순서와 고무 가스켓 두께 고르기",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-11-02",
+    publishedAt: "2026-11-02",
     readTime: "7분",
     summary: [
       "알루미늄 방충망은 자외선과 산성비에 노출되어 3~5년 경과 시 산화 부식이 진행되며 쇳가루 비산과 망 찢어짐 하자를 유발합니다.",
@@ -1901,11 +1901,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-18",
     slug: "water-meter-freezing-prevention-thawing",
-    title: "수도 계량기 동파 예방 보온 조치 및 해빙 응급 대처법",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-28",
-    publishedAt: "2026-10-28",
+    title: "겨울 한파 대비 수도 계량기 동파 예방법과 얼었을 때 대처",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-11-05",
+    publishedAt: "2026-11-05",
     readTime: "7분",
     summary: [
       "기온이 영하 5도 이하로 2일 이상 지속되면 계량기 보호통 내부 온도가 빙점 아래로 하강하여 계량기 유리 파손 및 관로 동결이 발생합니다.",
@@ -2010,11 +2010,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-19",
     slug: "kitchen-faucet-diy-replacement-teflon",
-    title: "싱크대 수전 셀프 교체 및 누수 방지 테프론 테이프 감는 법",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-29",
-    publishedAt: "2026-10-29",
+    title: "싱크대 수전 직접 교체하기와 누수 막는 테프론 테이프 감기",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-11-08",
+    publishedAt: "2026-11-08",
     readTime: "7분",
     summary: [
       "주방 싱크대 원홀 수전 교체 시 하부 앵글밸브 차단 및 관로 잔압 배출이 선행되어야 하며 규격 타공 구경(35~38mm) 일치 여부를 점검해야 합니다.",
@@ -2120,11 +2120,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-20",
     slug: "boiler-air-bleeding-pipe-cleaning",
-    title: "보일러 에어 빼기 및 난방 배관 청소 주기 점검 매뉴얼",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-30",
-    publishedAt: "2026-10-30",
+    title: "방바닥이 덜 따뜻할 때 보일러 에어 빼기와 난방 배관 점검",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-11-11",
+    publishedAt: "2026-11-11",
     readTime: "7분",
     summary: [
       "특정 방만 온도가 올라가지 않는 편난방 하자는 난방수 순환 관로 상단에 용존 기포(에어 포켓)가 적체되어 온수 순환을 물리적으로 가로막는 현상입니다.",
@@ -2224,11 +2224,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-21",
     slug: "moving-declutter-donation-receipt",
-    title: "이사 전 불필요한 물품 중고 매매 및 기부 영수증 발급 절차",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-10-31",
-    publishedAt: "2026-10-31",
+    title: "이사 전 안 쓰는 물건 정리, 중고 판매와 기부 영수증 받기",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-11-14",
+    publishedAt: "2026-11-14",
     readTime: "7분",
     summary: [
       "이사 비용을 대폭 절감하는 가장 확실한 공학적 방법은 불필요한 가구와 의류를 사전 비우기(Declutter)하여 적재 CBM(입방미터) 체적을 줄여 차량 톤수를 낮추는 것입니다.",
@@ -2333,11 +2333,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-22",
     slug: "mattress-dust-mite-sanitization-guide",
-    title: "매트리스 진드기 박멸 및 피톤치드 살균 홈케어 실무",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-01",
-    publishedAt: "2026-11-01",
+    title: "매트리스 집먼지진드기 줄이는 청소 주기와 습기 관리",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-11-17",
+    publishedAt: "2026-11-17",
     readTime: "7분",
     summary: [
       "매트리스 섬유 패브릭에 서식하는 집먼지진드기 본체와 사체, 배설물 속 '구아닌' 단백질 알레르겐은 아토피 피부염, 알레르기 비염, 천식을 유발하는 직접적 원인입니다.",
@@ -2448,11 +2448,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-23",
     slug: "digital-doorlock-password-change-reset",
-    title: "현관 디지털 도어록 비밀번호 변경 및 마스터키 초기화법",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-02",
-    publishedAt: "2026-11-02",
+    title: "이사 온 날 현관 디지털 도어록 비밀번호 변경과 초기화",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-11-20",
+    publishedAt: "2026-11-20",
     readTime: "7분",
     summary: [
       "신축 입주 및 이사 당일 전 거주자, 인테리어 공사인력, 건물 관리실이 등록했던 마스터 비밀번호(Master PIN) 및 마스터 카드키를 필히 전산 초기화해야 무단 침입을 차단합니다.",
@@ -2556,11 +2556,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-24",
     slug: "indoor-radon-measurement-ventilation",
-    title: "실내 라돈 농도 측정 및 저감 환기 프로토콜",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-03",
-    publishedAt: "2026-11-03",
+    title: "실내 라돈 측정기 대여 방법과 수치 낮추는 환기 습관",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-11-22",
+    publishedAt: "2026-11-22",
     readTime: "7분",
     summary: [
       "라돈(Rn-222)은 콘크리트 골조 및 천연 화강석 건축자재에서 방출되는 무색·무취의 1급 발암물질로 흡연에 이은 비흡연자 폐암 발병 원인 1위 위험 요소입니다.",
@@ -2664,11 +2664,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-25",
     slug: "built-in-wardrobe-condensation-clearance",
-    title: "붙박이장 결로 곰팡이 방지 가구 배치 이격 거리 기준",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-04",
-    publishedAt: "2026-11-04",
+    title: "붙박이장 뒤편 결로 곰팡이 막는 가구 띄우기 거리 기준",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-11-24",
+    publishedAt: "2026-11-24",
     readTime: "7분",
     summary: [
       "외벽과 맞닿은 붙박이장과 대형 옷장은 벽체 냉기와 가구 배면의 공기 정체 구역(Dead Air Zone) 형성으로 인해 겨울철 대규모 결로 곰팡이가 발생하는 최고 위험 구역입니다.",
@@ -2776,11 +2776,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-26",
     slug: "bathroom-silicone-reapplication-masking",
-    title: "욕실 실리콘 곰팡이 재시공 및 마스킹 테이프 라인 마감법",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-05",
-    publishedAt: "2026-11-05",
+    title: "욕실 곰팡이 핀 실리콘 떼어내고 깔끔하게 다시 쏘는 법",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-11-26",
+    publishedAt: "2026-11-26",
     readTime: "7분",
     summary: [
       "욕조 및 세면대 테두리의 곰팡이 핀 실리콘은 표면 락스 도포로 뿌리 균사가 사멸되지 않으므로 전용 스크래퍼로 100% 완전 박리 후 재시공해야 재발을 막습니다.",
@@ -2892,11 +2892,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-27",
     slug: "microwave-oven-steam-cleaning-guide",
-    title: "전자레인지 및 오븐 내부 찌든 때 스팀 세척 매뉴얼",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-06",
-    publishedAt: "2026-11-06",
+    title: "전자레인지·오븐 안쪽 찌든 기름때 스팀으로 불려 닦기",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-11-28",
+    publishedAt: "2026-11-28",
     readTime: "7분",
     summary: [
       "전자레인지 벽면에 비산한 유지방과 당분은 고주파 마이크로파에 의해 탄화 피막을 형성하여 유독 가스를 유발하고 마그네트론 발진 효율을 30% 저하시킵니다.",
@@ -3005,11 +3005,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-28",
     slug: "refrigerator-shelf-cleaning-frost-removal",
-    title: "냉장고 내부 선반 분해 세척 및 성에 제거 안전 가이드",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-07",
-    publishedAt: "2026-11-07",
+    title: "냉장고 유리 선반 안전하게 세척하기와 냉동실 성에 제거",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-11-30",
+    publishedAt: "2026-11-30",
     readTime: "7분",
     summary: [
       "냉장고 선반을 꺼내 즉시 온수를 부으면 급격한 열팽창 응력 차이로 강화유리가 폭발 파손되므로, 실온에서 30분간 자연 순응 후 미온수로 세척해야 합니다.",
@@ -3120,11 +3120,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-29",
     slug: "pet-relocation-stress-reduction-guide",
-    title: "이사 당일 반려동물(강아지·고양이) 안정 조치 및 이동 수칙",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-08",
-    publishedAt: "2026-11-08",
+    title: "이사 당일 강아지·고양이 스트레스 줄이는 이동과 적응 방법",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-12-01",
+    publishedAt: "2026-12-01",
     readTime: "7분",
     summary: [
       "이사 당일 낯선 작업 인력 출입과 4시간 이상 열려 있는 현관문은 반려동물의 극심한 공포 유발과 가출·실종 사고의 가장 큰 직접 원인입니다.",
@@ -3161,7 +3161,7 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
 
 <h3>2-1. 욕실 또는 미사용 작은 방을 활용한 '철통 격리실' 구축</h3>
 <p>이사 당일 아침 이사업체가 도착하기 30분 전, 욕실 또는 이삿짐이 전혀 없는 작은 방 하나를 지정하여 반려동물을 격리 수용합니다. 격리실 내부에는 평소 사용하던 방석, 덮던 담요, 물그릇, 애착 장난감을 배치합니다.</p>
-<p>가장 중요한 조치는 방문 외부에 A4 용지로 굵은 빨간색 글씨로 **'반려동물 격리실 - 절대 문 열지 마세요 (작업 금지 구역)'** 안내문을 눈높이에 테이프로 견고히 부착하고 방문 손잡이를 안쪽에서 잠그거나 열쇠로 시건하여 이사 인부의 부주의한 개폐를 물리적으로 차단해야 합니다.</p>
+<p>가장 중요한 조치는 방문 외부에 A4 용지로 굵은 빨간색 글씨로 <strong>'반려동물 격리실 - 절대 문 열지 마세요 (작업 금지 구역)'</strong> 안내문을 눈높이에 테이프로 견고히 부착하고 방문 손잡이를 안쪽에서 잠그거나 열쇠로 시건하여 이사 인부의 부주의한 개폐를 물리적으로 차단해야 합니다.</p>
 
 <h3>2-2. 펫호텔 위탁 및 지인 가택 사전 이송의 효용성</h3>
 <p>소음에 극도로 민감하거나 분리불안이 심한 개체는 이사 당일 오전 8시부터 오후 5시까지 동물병원 펫호텔이나 전문 위탁 돌봄 시설에 맡기는 것이 가장 안전합니다. 비용(1일 약 3만~5만 원선)이 발생하지만 실종 사고나 가구 운반 중 밟힘 파손 사고 위험을 제로로 방어할 수 있습니다.</p>
@@ -3228,11 +3228,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-30",
     slug: "post-move-in-defect-inspection-checklist",
-    title: "입주 후 하자 보수 체크리스트 작성 및 시공사 접수 양식",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-09",
-    publishedAt: "2026-11-09",
+    title: "입주 후 집 하자 체크리스트와 사진 남겨두는 요령",
+    category: "이사 기록",
+    author: "집구",
+    date: "2026-12-02",
+    publishedAt: "2026-12-02",
     readTime: "7분",
     summary: [
       "신축 아파트 및 인테리어 공사 후에는 공종별 법정 담보 책임 기간(마감 2년, 설비 3년, 단열·방수 5년, 구조체 10년) 내에 객관적 서면 하자를 접수해야 합니다.",
@@ -3258,8 +3258,8 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
 <p>신축 아파트 준공 입주 또는 구축 아파트 올수리 인테리어 공사 후 발생하는 건축적 결함은 '공동주택관리법 제36조' 및 '집합건물의 소유 및 관리에 관한 법률 제9조'에 의거하여 시공사 및 하자보수보증보험사에 법적 보수 책임을 청구할 수 있습니다. 하자는 공종에 따라 법정 담보 책임 기간이 엄격히 정해져 있으므로 기한 도과로 인한 권리 소멸을 방지해야 합니다.</p>
 
 <h3>1-1. 마감 공사(2년) vs 설비 공사(3년) vs 방수·단열(5년) vs 구조체(10년)</h3>
-<p>벽지 도배 들뜸, 바닥 마루 긁힘, 타일 줄눈 탈락, 창호 실리콘 코킹 등 미관상 마감 하자의 담보 기간은 **2년**입니다. 반면 위생 급수 배관 누수, 난방 분배기 결함, 실내 환기 덕트 이상, 전기 배선 하자는 **3년**의 법적 담보 책임을 집니다.</p>
-<p>지하주차장 균열 누수, 외벽 방수 하자, 창호 단열재 결손으로 인한 실내 결로는 **5년**, 건물의 안전을 좌우하는 기둥, 보, 내력벽, 바닥 슬래브의 균열 및 침하 등 중대 구조 하자는 최장 **10년**간 법적 보수를 보장받을 수 있습니다.</p>
+<p>벽지 도배 들뜸, 바닥 마루 긁힘, 타일 줄눈 탈락, 창호 실리콘 코킹 등 미관상 마감 하자의 담보 기간은 <strong>2년</strong>입니다. 반면 위생 급수 배관 누수, 난방 분배기 결함, 실내 환기 덕트 이상, 전기 배선 하자는 <strong>3년</strong>의 법적 담보 책임을 집니다.</p>
+<p>지하주차장 균열 누수, 외벽 방수 하자, 창호 단열재 결손으로 인한 실내 결로는 <strong>5년</strong>, 건물의 안전을 좌우하는 기둥, 보, 내력벽, 바닥 슬래브의 균열 및 침하 등 중대 구조 하자는 최장 <strong>10년</strong>간 법적 보수를 보장받을 수 있습니다.</p>
 
 <h3>1-2. 임차인과 임대인의 하자 통지 의무(민법 제634조) 및 책임 분담</h3>
 <p>전월세 임차인은 입주 직후 하자를 발견했을 때 지체 없이 임대인에게 사진과 함께 통지해야 할 법적 의무(민법 제634조)를 부담합니다. 통지를 게을리하여 누수나 결로 피해가 확산된 경우, 임차인에게도 손해배상 과실 상계 책임이 인정될 수 있으므로 입주 당일 증빙 채증이 필수적입니다.</p>
@@ -3342,11 +3342,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-31",
     slug: "wall-anchoring-heavy-shelf-drywall-toggle-bolt",
-    title: "석고보드 벽면 중량 선반 설치용 토글볼트 및 앵커 시공법",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-10",
-    publishedAt: "2026-11-10",
+    title: "석고보드 벽에 무거운 선반 달 때 토글볼트·앙카 선택법",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-12-03",
+    publishedAt: "2026-12-03",
     readTime: "7분",
     summary: [
       "석고보드 벽체는 두께 9.5~12.5mm로 인장 강도가 취약하므로 일반 나사못 직결 시 하중을 견디지 못하고 벽체가 파손 탈락합니다.",
@@ -3452,123 +3452,13 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
 `
   },
   {
-    id: "manual-32",
-    slug: "kitchen-sink-drain-odor-trap-replacement-guide",
-    title: "주방 싱크대 배수구 트랩 교체 및 하수구 악취 차단 시공",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-11",
-    publishedAt: "2026-11-11",
-    readTime: "7분",
-    summary: [
-      "싱크대 하부장 악취의 90%는 주름관 내부 유지방 슬러지 고착 부패와 하수관 바닥 연결부 고무 캡 밀폐 불량에서 비롯됩니다.",
-      "오래된 배수통은 올스텐 배수구 세트로 전면 교체하여 곰팡이와 음식물 찌꺼기 침착을 물리적으로 원천 차단해야 합니다.",
-      "바닥 직관 하수구에는 볼 개폐식 실리콘 에어캡 트랩을 삽입하고 실리콘 냄새 방지 패킹으로 2중 밀폐 마감해야 하수 가스 역류를 차단합니다."
-],
-    faq: [
-      {
-            "q": "배수관에 뜨거운 물과 락스를 부어도 하부장 악취가 안 없어지는 이유는 무엇입니까?",
-            "a": "악취가 배수구 내부가 아니라 싱크대 바닥 하수관 틈새를 통해 올라오는 하수관 본관 메탄가스 역류이기 때문입니다. 배관 내부 세척과 무관하게 바닥 연결관 밀폐 캡과 역류 방지 트랩을 시공해야 해결됩니다."
-      },
-      {
-            "q": "올스텐 배수통과 일반 플라스틱 배수통의 차이는 무엇입니까?",
-            "a": "일반 플라스틱 배수통은 표면 미세 스크래치에 음식물 유지방이 침투해 끈적한 유기막을 형성하지만, 스테인리스 304 재질은 표면 조도가 매끄러워 찌꺼기 흡착이 없고 곰팡이가 증식하지 않아 냄새가 발생하지 않습니다."
-      },
-      {
-            "q": "배수관 호스가 S자나 U자로 처지면 왜 문제가 됩니까?",
-            "a": "호스가 늘어져 처지면 그 굴곡부에 오물이 정체되어 부패 슬러지를 형성하고 물 빠짐 유속을 떨어뜨려 역류를 유발합니다. 배수 호스는 최단 거리 직선 하향 구배로 팽팽하게 재단해 연결해야 합니다."
-      }
-],
-    content: `<h2>1. 주방 싱크대 하부장 악취 발생의 2대 근본 원인과 역학 구조</h2>
-<p>설거지 후 하부장 도어를 열었을 때 뿜어져 나오는 썩은 달걀 냄새나 시궁창 냄새는 싱크대 볼 표면의 오염이 아니라, 눈에 보이지 않는 하부 배관의 구조적 기밀 실패에서 발생합니다.</p>
-
-<h3>1-1. 주름관(PVC 자바라) 내부 연질 바이오필름 및 고착 슬러지</h3>
-<p>주방 조리 후 배출되는 동물성 기름(삼겹살 피지, 버터 등)은 상온에서 응고되는 포화지방산입니다. 연질 주름관 내부의 굴곡진 주름 사이에 응고된 유지방과 세제 찌꺼기가 엉겨 붙어 두께 3~5mm의 검은 바이오필름 썩은 층을 형성하며 지속적인 악취 가스를 방출합니다.</p>
-
-<h3>1-2. 바닥 50mm PVC 배수관과 호스 접속부의 기압차 가스 역류</h3>
-<p>아파트 하수 수직 본관은 기압 변동이 지속적으로 발생합니다. 세대 바닥에서 올라오는 50mm 배수관과 싱크대 호스 접합부에 고무 마감 캡(악취방지 캡)이 헐겁거나 찢어져 있으면, 하수관의 메탄가스와 암모니아, 나방파리 유충이 압력차로 인해 실내로 여과 없이 뿜어져 올라옵니다.</p>
-
-<div class="table-container">
-<table>
-  <thead>
-    <tr>
-      <th>점검 부위</th>
-      <th>고장 및 불량 증상</th>
-      <th>악취 침투 메커니즘</th>
-      <th>표준 교체 주기</th>
-      <th>해결 실무 공법</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><strong>싱크대 배수통 본체</strong></td>
-      <td>플라스틱 변색, 나사선 누수</td>
-      <td>내부 잔류 찌꺼기 혐기성 부패</td>
-      <td>3년 ~ 5년</td>
-      <td>스테인리스 304 일체형 배수통 교체</td>
-    </tr>
-    <tr>
-      <td><strong>오버플로우 연결관</strong></td>
-      <td>상단 숨구멍 호스 경화 흑변</td>
-      <td>역류 방지 봉수 없음</td>
-      <td>배수통 교체 시 동시</td>
-      <td>오버플로우 관 내부 솔 세척 및 신품 교체</td>
-    </tr>
-    <tr>
-      <td><strong>하부 배수 주름관</strong></td>
-      <td>호스 처짐, 기름 슬러지 적체</td>
-      <td>배수 지연 및 관벽 자체 부패</td>
-      <td>2년 ~ 3년</td>
-      <td>최단 거리 재단 후 직선 하향 구배 연결</td>
-    </tr>
-    <tr>
-      <td><strong>바닥 하수관 연결부</strong></td>
-      <td>방취 캡 이탈, 유격 틈새 발생</td>
-      <td>공동 배관 메탄가스 직간접 분출</td>
-      <td>상시 점검</td>
-      <td>볼 개폐식 차단 트랩 + 실리콘 방취 캡 밀봉</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-<h2>2. 올스텐 배수구 및 실리콘 차단 트랩 자가 교체 매뉴얼</h2>
-<p>공구 세트(첼라 렌치, 가위, 테프론 테이프)를 준비하고 하부 급수 밸브를 잠근 뒤 작업에 착수합니다.</p>
-
-<h3>2-1. 기존 노후 플라스틱 배수통 해체 및 스테인리스 림 청소</h3>
-<p>하부장 바닥에 신문지와 대야를 받치고, 배수통 하부의 대구경 플라스틱 너트를 시계 반대 방향으로 회전시켜 해체합니다. 싱크볼과 분리된 구멍 테두리에 10년 묵은 검은 기름때와 곰팡이 잔여물이 두껍게 굳어 있으므로 소독용 알코올과 수세미를 이용해 반짝이는 원형 스테인리스 면이 노출될 때까지 완벽히 세척 탈지합니다.</p>
-
-<h3>2-2. 신품 올스텐 배수통 가스켓 밀착 및 주름관 최단 배관</h3>
-<p>신품 스테인리스 배수통 상단에 고무 패킹을 안착시키고 싱크볼 상부에서 아래로 밀어 넣은 뒤 하부 고정 링을 단단히 조입니다. 이때 고무 패킹이 한쪽으로 씹히면 누수가 발생하므로 사방 균일한 압력으로 체결합니다.</p>
-<p>배수 호스는 바닥 배수관까지 늘어짐 없이 매끄러운 완경사를 이루도록 전용 가위로 여분을 과감히 잘라내어 최단 배관을 구성합니다. 바닥 50mm 관 내부에는 자석 또는 실리콘 볼 방식의 역류 방지 트랩을 삽입하고 악취 방지 캡을 씌운 뒤 배관용 알루미늄 은박 테이프로 이음매를 3겹 감아 완벽한 무취 기밀을 완성합니다.</p>
-
-<h2>3. 싱크대 역류 방지 3중 기밀 배관 표준 시공 기준</h2>
-<p>싱크대 하부장 배수관 시공 시 배수 유속을 최대화하면서 하수구 냄새를 100% 차단하기 위한 배관 물리학적 시공 규칙입니다.</p>
-
-<h3>3-1. 자연 낙하 중력 배수를 위한 최소 구배 1/50 준수</h3>
-<p>싱크대 배수 호스가 바닥 50mm 하수관으로 진입할 때 수평 구간이 길어지면 오물이 침전되어 슬러지가 급격히 쌓입니다. 호스는 반드시 1m당 2cm 이상의 낙차(1/50 구배)를 확보해야 하며, 호스가 아래로 축 늘어져 U자 형태를 이루지 않도록 케이블 타이로 하부장 지지목에 견고히 결속 고정해야 합니다.</p>
-
-<h3>3-2. 알루미늄 배관 테이프와 바이오 실리콘을 이용한 2차 밀폐</h3>
-<p>바닥 하수관에 방취 캡을 끼운 것만으로는 미세한 가스 압력을 견디지 못하고 틈새로 냄새가 샙니다. 방취 캡 삽입 후 외경 둘레를 따라 배관 전용 두꺼운 알루미늄 은박 테이프로 3~4회 밀착 권선하고, 호스 인입부 모서리에 바이오 실리콘을 도포하여 미세 틈새를 0.1mm도 남기지 않고 기밀 차단해야 합니다.</p>
-
-<h2>4. 입주 후 배수관 유지관리 및 슬러지 용해 열수 플러싱 프로토콜</h2>
-<p>교체된 배수 시스템을 5년 이상 무취 청결 상태로 유지하기 위한 정기 유지보수 매뉴얼입니다.</p>
-
-<h3>4-1. 60℃ 온수와 과탄산소다를 이용한 주기적 화학 용해</h3>
-<p>주 1회 취침 전 배수구에 과탄산소다(Sodium Percarbonate) 1종이컵을 골고루 뿌린 후, 60℃ 내외의 따뜻한 물 2리터를 천천히 부어줍니다. 과탄산소다가 분해되면서 발생하는 활성 산소 미세 기포가 배수관 벽면에 흡착된 기름때와 단백질 막을 화학적으로 박리 세정합니다. 단, 80℃ 이상의 펄펄 끓는 물은 PVC 연질 호스를 변형시킬 수 있으므로 미온수 온도를 엄수해야 합니다.</p>
-
-<h3>4-2. 담수 대량 방류를 통한 사이펀 와류 세척</h3>
-<p>싱크볼에 물을 80% 이상 가득 채운 후 배수 마개를 한 번에 뽑아 다량의 물을 일시에 방류(플러싱)합니다. 이때 발생하는 강한 수압과 회전 와류가 배관 내부에 머무르려던 미세 찌꺼기를 바닥 하수 본관까지 완벽하게 밀어내어 관내 침전물 형성을 원천 예방합니다.</p>
-`
-  },
-  {
     id: "manual-33",
     slug: "bathroom-exhaust-fan-damper-backflow-prevention",
-    title: "욕실 환풍기 전동 댐퍼 설치 및 담배 연기·악취 역류 차단법",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-12",
-    publishedAt: "2026-11-12",
+    title: "욕실 환풍기 전동 댐퍼 달아 담배 냄새·악취 역류 막기",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-12-04",
+    publishedAt: "2026-12-04",
     readTime: "7분",
     summary: [
       "공동주택 욕실 환기 덕트는 층간 공유 입상관 구조로 타 세대의 담배 연기와 음식물 냄새가 정압 차이로 인해 실내로 역류합니다.",
@@ -3654,11 +3544,11 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   {
     id: "manual-34",
     slug: "washing-machine-water-supply-hose-leakage-prevention",
-    title: "세탁기 급수 호스 원터치 커플러 체결 및 누수 침수 예방 매뉴얼",
-    category: "이사·홈케어 매뉴얼",
-    author: "주거환경기술연구팀",
-    date: "2026-11-13",
-    publishedAt: "2026-11-13",
+    title: "세탁기 급수 호스 물 새지 않게 연결하는 법과 누수 예방",
+    category: "집 관리 메모",
+    author: "집구",
+    date: "2026-12-05",
+    publishedAt: "2026-12-05",
     readTime: "7분",
     summary: [
       "세탁기 급수 호스 이탈 사고는 아래층 도배·마루를 침수시켜 수백만 원의 누수 손해배상 책임을 유발하는 주요 주거 사고입니다.",
@@ -3745,6 +3635,8 @@ export const SCHEDULED_ARTICLES: ManualArticle[] = [
   }
 ];
 
+export const BLOG_CATEGORIES = ["이사 기록", "집 관리 메모"] as const;
+
 export const ALL_MANUAL_ARTICLES = [...MANUAL_ARTICLES, ...SCHEDULED_ARTICLES];
 
 /**
@@ -3754,17 +3646,16 @@ export function getArticlePublishTime(articleId: string, index: number): string 
   const numMatch = articleId.match(/\d+/);
   const num = numMatch ? parseInt(numMatch[0], 10) : index;
   const seed = (num + 7) * 7919;
-  const hour = 8 + (seed % 14); // 08시 ~ 21시 사이 자연스러운 시간대
-  const minute = (seed * 31) % 60; // 00분 ~ 59분
+  const hour = 8 + (seed % 14);
+  const minute = (seed * 31) % 60;
   return `${String(hour).padStart(2, "0")}:${String(minute).padStart(2, "0")}`;
 }
 
 /**
- * Returns only articles that are published as of current date and time (KST standard)
+ * Returns only articles that are published as of current date and time (KST standard), newest first
  */
 export function getActiveManualArticles(currentDateStr?: string, currentTimeStr?: string): ManualArticle[] {
   const now = new Date();
-  // KST offset (UTC + 9)
   const kst = new Date(now.getTime() + (9 * 60 + now.getTimezoneOffset()) * 60000);
   const todayStr = currentDateStr || kst.toISOString().split("T")[0];
   const timeStr = currentTimeStr || `${String(kst.getHours()).padStart(2, "0")}:${String(kst.getMinutes()).padStart(2, "0")}`;
@@ -3778,10 +3669,16 @@ export function getActiveManualArticles(currentDateStr?: string, currentTimeStr?
       return pubTime <= timeStr;
     }
     return false;
+  }).sort((a, b) => {
+    if (a.publishedAt !== b.publishedAt) {
+      return b.publishedAt.localeCompare(a.publishedAt);
+    }
+    return b.id.localeCompare(a.id);
   });
 }
 
 export function getManualArticleBySlug(slug: string): ManualArticle | undefined {
   const cleanSlug = slug.trim().toLowerCase().replace(/^\/post\//, "").replace(/\/$/, "");
-  return ALL_MANUAL_ARTICLES.find(a => a.slug.toLowerCase() === cleanSlug);
+  return ALL_MANUAL_ARTICLES.find(a => a.slug.toLowerCase() === cleanSlug || a.id.toLowerCase() === cleanSlug);
 }
+

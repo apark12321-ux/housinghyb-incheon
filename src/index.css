@@ -1,290 +1,135 @@
-@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
-  --font-display: "Pretendard Variable", "Pretendard", "Plus Jakarta Sans", sans-serif;
-  --font-mono: "JetBrains Mono", monospace;
-  
-  --color-brand-50: #eff6ff;
-  --color-brand-100: #dbeafe;
-  --color-brand-500: #2563eb;
-  --color-brand-600: #1d4ed8;
-  --color-brand-700: #1e40af;
+  --font-sans: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --font-serif: "Gowun Batang", Georgia, "Times New Roman", serif;
 }
 
-html, body {
+html,
+body {
   font-family: var(--font-sans);
-  background-color: #f8fafc;
-  color: #0f172a;
+  background-color: #fafaf8;
+  color: #1c1917;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  letter-spacing: -0.01em; /* 모바일/데스크톱 최적 자간 -0.01em */
+  letter-spacing: -0.01em;
   word-break: keep-all;
   overflow-wrap: break-word;
-  overflow-x: hidden;
-  max-width: 100%;
 }
 
-/* 부드러운 스크롤바 */
-::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
-}
-::-webkit-scrollbar-track {
-  background: #f1f5f9;
-}
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 9999px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+/* Clean personal blog reading typography */
+.post-prose {
+  color: #292524;
+  font-size: 1.03125rem;
+  line-height: 1.88;
 }
 
-/* 블로그 및 정책 아티클 풍부한 타이포그래피 - 가독성 향상 & 폰트 크기 증대 */
-.article-rich-content h2 {
-  font-size: 1.75rem; /* 28px */
-  font-weight: 800;
-  color: #0f172a;
-  margin-top: 2.5rem;
-  margin-bottom: 1.25rem;
-  border-left: 5px solid #2563eb;
-  padding-left: 1rem;
-  line-height: 1.4;
-  letter-spacing: -0.01em;
-}
-
-@media (max-width: 640px) {
-  .article-rich-content h2 {
-    font-size: 1.45rem;
-    margin-top: 2rem;
-    padding-left: 0.75rem;
-  }
-}
-
-.article-rich-content h3 {
-  font-size: 1.375rem; /* 22px */
+.post-prose h2 {
+  font-family: var(--font-serif);
+  font-size: 1.375rem;
   font-weight: 700;
-  color: #1e293b;
-  margin-top: 2rem;
-  margin-bottom: 1rem;
-  letter-spacing: -0.01em;
+  color: #1c1917;
+  margin-top: 2.75rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #e7e5e4;
   line-height: 1.45;
+  text-wrap: balance;
 }
 
-@media (max-width: 640px) {
-  .article-rich-content h3 {
-    font-size: 1.25rem;
-  }
+.post-prose h3 {
+  font-size: 1.09375rem;
+  font-weight: 600;
+  color: #1c1917;
+  margin-top: 1.85rem;
+  margin-bottom: 0.65rem;
+  line-height: 1.5;
 }
 
-.article-rich-content p {
-  font-size: 1.15rem; /* 18.4px로 본문 폰트 상향 조정 */
-  line-height: 1.9; /* 쾌적한 1.9 행간 적용 */
-  letter-spacing: -0.01em; /* 자간 -0.01em 적용 */
-  color: #334155; /* 선명한 고대비 슬레이트 */
-  margin-bottom: 1.5rem;
-  word-break: keep-all;
+.post-prose p {
+  margin-bottom: 1.25rem;
+  color: #44403c;
 }
 
-@media (max-width: 640px) {
-  .article-rich-content p {
-    font-size: 1.15rem; /* 모바일 환경에서도 동일하게 1.15rem 적용 */
-    line-height: 1.9;
-    letter-spacing: -0.01em;
-  }
+.post-prose ul,
+.post-prose ol {
+  margin-bottom: 1.35rem;
+  padding-left: 1.35rem;
+  color: #44403c;
 }
 
-.article-rich-content ul, .article-rich-content ol {
-  padding-left: 1.5rem;
-  margin-bottom: 1.5rem;
-  color: #334155;
-}
-
-.article-rich-content ul {
+.post-prose ul {
   list-style-type: disc;
 }
 
-.article-rich-content ol {
+.post-prose ol {
   list-style-type: decimal;
 }
 
-.article-rich-content li {
-  font-size: 1.15rem;
-  line-height: 1.9;
-  letter-spacing: -0.01em;
-  margin-bottom: 0.75rem;
+.post-prose li {
+  margin-bottom: 0.55rem;
+  line-height: 1.8;
 }
 
-@media (max-width: 640px) {
-  .article-rich-content li {
-    font-size: 1.15rem;
-    line-height: 1.9;
-    letter-spacing: -0.01em;
-  }
+.post-prose strong {
+  font-weight: 600;
+  color: #1c1917;
 }
 
-.article-rich-content strong {
-  font-weight: 700;
-  color: #0f172a;
-}
-
-.article-rich-content {
-  overflow-wrap: break-word;
-  word-break: keep-all;
-  max-width: 100%;
-}
-
-.article-rich-content img,
-.article-rich-content iframe,
-.article-rich-content video {
-  max-width: 100% !important;
-  height: auto;
-  box-sizing: border-box;
-}
-
-.article-rich-content pre,
-.article-rich-content code {
-  max-width: 100%;
-  overflow-x: auto;
-  word-break: break-all;
-}
-
-.article-rich-content table {
+.post-prose .table-container {
   width: 100%;
-  max-width: 100%;
-  border-collapse: collapse;
-  margin: 1.5rem 0;
-  font-size: 0.95rem;
-  display: block;
   overflow-x: auto;
+  margin: 1.75rem 0;
+  border: 1px solid #e7e5e4;
+  border-radius: 6px;
+  background-color: #ffffff;
   -webkit-overflow-scrolling: touch;
 }
 
-.article-rich-content th, .article-rich-content td {
-  border: 1px solid #e2e8f0;
-  padding: 0.75rem 0.875rem;
+.post-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
+}
+
+.post-prose th,
+.post-prose td {
+  padding: 0.7rem 0.9rem;
   text-align: left;
-  min-width: 120px;
+  border-bottom: 1px solid #f0efec;
+  vertical-align: top;
 }
 
-.article-rich-content th {
-  background-color: #f1f5f9;
-  font-weight: 700;
-  color: #0f172a;
-}
-
-/* 목차 (TOC) 스타일 */
-.toc-numbered, .toc-compact, .toc-card {
-  background-color: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-radius: 1rem;
-  padding: 1.25rem 1.5rem;
-  margin-bottom: 2rem;
-}
-.toc-numbered p, .toc-compact p, .toc-card p {
-  font-weight: 700;
-  font-size: 1.05rem;
-  color: #0f172a;
-  margin-bottom: 0.75rem;
-}
-.toc-numbered ul, .toc-compact ul, .toc-card ul {
-  list-style-type: none !important;
-  padding-left: 0 !important;
-  margin-bottom: 0 !important;
-}
-.toc-numbered li, .toc-compact li, .toc-card li {
-  margin-bottom: 0.5rem !important;
-}
-.toc-numbered a, .toc-compact a, .toc-card a {
-  color: #1d4ed8;
-  font-size: 1rem;
+.post-prose th {
+  background-color: #f5f5f2;
   font-weight: 600;
-  text-decoration: none;
-}
-.toc-numbered a:hover, .toc-compact a:hover, .toc-card a:hover {
-  text-decoration: underline;
+  color: #1c1917;
+  white-space: nowrap;
 }
 
-/* AEO / GEO AI 요약 스니펫 박스 */
-.direct-answer-box {
-  background-color: #eff6ff;
-  border: 1px solid #bfdbfe;
-  border-left: 5px solid #2563eb;
-  border-radius: 1rem;
-  padding: 1.375rem 1.625rem;
-  margin-bottom: 2rem;
-}
-.direct-answer-box h4 {
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: #1e3a8a;
-  margin-bottom: 0.625rem;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-.direct-answer-box p {
-  font-size: 1.03125rem;
-  line-height: 1.75;
-  color: #1e293b;
-  margin-bottom: 0;
+.post-prose tbody tr:last-child td {
+  border-bottom: none;
 }
 
-/* 4개 블로그 고도화 템플릿: 핵심 요약 카드 & 체크리스트 블록 */
-.summary-card {
-  position: relative;
-  background: linear-gradient(135deg, rgba(239, 246, 255, 0.9) 0%, rgba(248, 250, 252, 0.95) 50%, rgba(238, 242, 255, 0.7) 100%);
-  border: 1.5px solid #bfdbfe;
-  border-radius: 1rem;
-  box-shadow: 0 4px 12px -2px rgba(37, 99, 235, 0.06);
+.post-prose td {
+  color: #44403c;
+  min-width: 110px;
 }
 
-.summary-card ul {
-  padding-left: 0 !important;
-  list-style-type: none !important;
-  margin-bottom: 0 !important;
+@media (max-width: 640px) {
+  .post-prose {
+    font-size: 1rem;
+    line-height: 1.85;
+  }
+
+  .post-prose h2 {
+    font-size: 1.225rem;
+    margin-top: 2.25rem;
+  }
+
+  .post-prose h3 {
+    font-size: 1.03125rem;
+  }
 }
-
-.summary-card li {
-  font-size: 1rem !important;
-  line-height: 1.6 !important;
-  margin-bottom: 0.6rem !important;
-}
-
-.checklist-block {
-  position: relative;
-  background: linear-gradient(135deg, rgba(236, 253, 245, 0.8) 0%, rgba(255, 255, 255, 0.95) 60%, rgba(240, 253, 250, 0.7) 100%);
-  border: 1.5px solid #a7f3d0;
-  border-radius: 1rem;
-  box-shadow: 0 4px 14px -2px rgba(16, 185, 129, 0.06);
-}
-
-.checklist-block ul {
-  padding-left: 0 !important;
-  list-style-type: none !important;
-  margin-bottom: 0 !important;
-}
-
-.checklist-item {
-  transition: all 0.2s ease;
-  background: #ffffff;
-}
-
-.checklist-item:hover {
-  border-color: #34d399;
-  background-color: #f0fdf4;
-}
-
-.checklist-item input[type="checkbox"]:checked + label span:first-child {
-  text-decoration: line-through;
-  color: #64748b;
-}
-
-.checklist-item input[type="checkbox"]:checked + label p {
-  color: #94a3b8;
-}
-
-

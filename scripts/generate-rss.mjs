@@ -1,48 +1,18 @@
-/**
- * 빌드 후 dist/rss.xml을 자동 생성.
- * constants.ts의 게시물을 읽어 RSS 2.0 피드를 만든다.
- * 배포된 URL과 동일한 slug 규칙(.slice(0,25))을 사용해 일관성 유지.
- *
- * 사용: package.json build 스크립트 뒤에 `&& node scripts/generate-rss.mjs` 추가.
- */
-import { readFileSync, writeFileSync, existsSync } from "fs";
+import { writeFileSync, existsSync, mkdirSync } from "fs";
 import { fileURLToPath } from "url";
 import { dirname, resolve } from "path";
-import { POSTS } from "../src/data/posts.ts";
+import { getActiveManualArticles } from "../src/data/manual-articles.ts";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
 const DIST = resolve(ROOT, "dist");
+const PUBLIC = resolve(ROOT, "public");
 const SITE_URL = "https://zip9.kr";
-const SITE_NAME = "하우징허브";
-const SITE_DESC = "청약·전월세·이사·대출 등 실생활 주거 정보를 제공하는 하우징허브입니다.";
+const BLOG_NAME = "집구 기록장";
+const BLOG_DESC = "이사와 자취, 집 안 크고 작은 수리를 겪으며 직접 정리해 둔 생활 메모입니다.";
 
-// 배포 URL과 동일한 slugify (단어 사이 대시 적용)
-function slugify(title) {
-  if (!title) return "";
-  return title
-    .trim()
-    .toLowerCase()
-    .replace(/[\s_:\-\+·\.\?,\!\[\]\(\)"']/g, "-")
-    .replace(/[^\w\uAC00-\uD7A3\-]/g, "")
-    .replace(/-+/g, "-")
-    .replace(/^-+|-+$/g, "");
-}
-
-// HTML 태그 제거 (description 평문화)
-function stripHtml(html) {
-  return html
-    .replace(/<style[\s\S]*?<\/style>/gi, "")
-    .replace(/<script[\s\S]*?<\/script>/gi, "")
-    .replace(/<[^>]*>/g, " ")
-    .replace(/&[a-z]+;/gi, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-// XML 특수문자 이스케이프
 function xmlEscape(str) {
-  return String(str)
+  return String(str || "")
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
@@ -50,38 +20,20 @@ function xmlEscape(str) {
     .replace(/'/g, "&apos;");
 }
 
-// POSTS 리스트 반환 (고정 정적 POSTS)
-function loadPosts() {
-  return [...POSTS].sort((a, b) => {
-    const dateA = `${a.date || ""} ${a.time || "00:00:00"}`;
-    const dateB = `${b.date || ""} ${b.time || "00:00:00"}`;
-    return dateB.localeCompare(dateA);
-  });
-}
-
-function buildRss(posts) {
-  // 최신순 정렬
-  const sorted = [...posts].sort((a, b) => (a.date < b.date ? 1 : -1));
-  const latest = sorted.slice(0, 30); // 최신 30개
-
+function buildRss(articles) {
+  const latest = articles.slice(0, 30);
   const lastBuildDate = new Date().toUTCString();
-  const pubDate = sorted.length
-    ? new Date(sorted[0].date + "T09:00:00+09:00").toUTCString()
-    : lastBuildDate;
-
   const items = latest
-    .map((p) => {
-      const slug = slugify(p.title) || p.id;
-      const link = `${SITE_URL}/post/${encodeURIComponent(slug)}`;
-      const desc = p.excerpt || stripHtml(p.content).slice(0, 200);
-      const itemPubDate = new Date(p.date + "T09:00:00+09:00").toUTCString();
+    .map((a) => {
+      const link = `${SITE_URL}/post/${encodeURIComponent(a.slug)}`;
+      const pubDate = new Date(`${a.publishedAt}T09:00:00+09:00`).toUTCString();
       return `    <item>
-      <title>${xmlEscape(p.title)}</title>
+      <title>${xmlEscape(a.title)}</title>
       <link>${link}</link>
       <guid isPermaLink="true">${link}</guid>
-      <description>${xmlEscape(desc)}</description>
-      <category>${xmlEscape(p.category)}</category>
-      <pubDate>${itemPubDate}</pubDate>
+      <description>${xmlEscape(a.summary[0] || "")}</description>
+      <category>${xmlEscape(a.category)}</category>
+      <pubDate>${pubDate}</pubDate>
     </item>`;
     })
     .join("\n");
@@ -89,12 +41,11 @@ function buildRss(posts) {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${xmlEscape(SITE_NAME)}</title>
-    <link>${SITE_URL}</link>
-    <description>${xmlEscape(SITE_DESC)}</description>
+    <title>${xmlEscape(BLOG_NAME)}</title>
+    <link>${SITE_URL}/</link>
+    <description>${xmlEscape(BLOG_DESC)}</description>
     <language>ko-KR</language>
     <lastBuildDate>${lastBuildDate}</lastBuildDate>
-    <pubDate>${pubDate}</pubDate>
     <atom:link href="${SITE_URL}/rss.xml" rel="self" type="application/rss+xml" />
 ${items}
   </channel>
@@ -103,11 +54,10 @@ ${items}
 }
 
 if (!existsSync(DIST)) mkdirSync(DIST, { recursive: true });
-const PUBLIC = resolve(ROOT, "public");
 if (!existsSync(PUBLIC)) mkdirSync(PUBLIC, { recursive: true });
 
-const posts = loadPosts();
-const rss = buildRss(posts);
+const articles = getActiveManualArticles();
+const rss = buildRss(articles);
 writeFileSync(resolve(DIST, "rss.xml"), rss, "utf8");
 writeFileSync(resolve(PUBLIC, "rss.xml"), rss, "utf8");
-console.log(`[rss] generated for ${Math.min(posts.length, 30)} of ${posts.length} posts → dist/ & public/ (rss.xml)`);
+console.log(`[rss] generated for ${Math.min(articles.length, 30)} posts -> dist/ & public/`);
