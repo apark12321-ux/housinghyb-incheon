@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="입주 후 집 하자 점검 구역과 사진 3세트 채증 원칙">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">입주 하자 4대 영역</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">입주 후 집 하자 점검 구역과 사진 3세트 채증 원칙</text>
+  <g>
+    <rect x="44" y="102" width="420" height="278" rx="8" fill="url(#grid)" stroke="#e5e2dc" stroke-width="1.2"/>
+    <g transform="translate(44, 102)">
+    <rect x="34" y="36" width="352" height="168" rx="7" fill="#ffffff" stroke="#57534e" stroke-width="1.6"/>
+    
+      <rect x="52" y="56" width="146" height="56" rx="5" fill="#f5f8f6" stroke="#d5e2dc"/>
+      <text x="64" y="80" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">① 창호·단열</text>
+      <text x="64" y="100" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" fill="#57534e">개폐·잠금·결로 흔적</text>
+    
+      <rect x="222" y="56" width="146" height="56" rx="5" fill="#f5f8f6" stroke="#d5e2dc"/>
+      <text x="234" y="80" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">② 수전·배수</text>
+      <text x="234" y="100" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" fill="#57534e">수압·역류·싱크 하부 누수</text>
+    
+      <rect x="52" y="126" width="146" height="56" rx="5" fill="#f5f8f6" stroke="#d5e2dc"/>
+      <text x="64" y="150" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">③ 마루·타일</text>
+      <text x="64" y="170" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" fill="#57534e">들뜸·찍힘·줄눈 크랙</text>
+    
+      <rect x="222" y="126" width="146" height="56" rx="5" fill="#f5f8f6" stroke="#d5e2dc"/>
+      <text x="234" y="150" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">④ 전기·난방</text>
+      <text x="234" y="170" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" fill="#57534e">콘센트 통전·보일러 작동</text>
+    
+    <rect x="34" y="216" width="352" height="44" rx="6" fill="#fef3c7" stroke="#d97706"/>
+    <text x="210" y="236" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#92400e">하자 사진 3세트 촬영 원칙</text>
+    <text x="210" y="252" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" fill="#78350f">원경(공간 위치) + 중경(마스킹 테이프 표기) + 근경(자/동전 크기 비교)</text>
+  </g>
+    
+        <rect x="482" y="122" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="122" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="143" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">창호·결로·방충망</text>
+        <text x="498" y="162" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">개폐 걸림·잠금장치·유리 긁힘·외풍 확인</text>
+      
+        <rect x="482" y="184" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="184" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="205" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">수전·배수·누수</text>
+        <text x="498" y="224" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">모든 수전 3분 동시 가동 · 싱크 하부 누수 확인</text>
+      
+        <rect x="482" y="246" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="246" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="267" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">바닥·벽지·타일</text>
+        <text x="498" y="286" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">마루 들뜸·찍힘 · 욕실 타일 빈 소리 타진</text>
+      
+        <rect x="482" y="308" width="272" height="52" rx="6" fill="#fffbeb" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="308" width="4" height="52" rx="2" fill="#b45309"/>
+        <text x="498" y="329" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">사진 3세트 촬영 원칙</text>
+        <text x="498" y="348" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">원경(방 전체) + 중경(테이프 표기) + 근경(자 대조)</text>
+      
+    <text x="482" y="376" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#2f5d50">임대차는 입주 당일 임대인에게 문자로 사진 일괄 전송</text>
+  </g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">짐이 들어온 뒤 발견한 마루 찍힘이나 창호 파손은 입주자 과실로 오해받기 쉬워 입주 전 기록이 필수입니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

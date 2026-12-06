@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="오염 유형별 세제 선택과 절대 금지 조합">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">세제 안전 기준</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">오염 유형별 세제 선택과 절대 금지 조합</text>
+  <g>
+    
+      <rect x="48" y="102" width="338" height="236" rx="8" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+      <rect x="48" y="102" width="338" height="58" rx="8" fill="#e8f0ed"/>
+      <text x="66" y="125" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">용도별 적정 세제</text>
+      <text x="66" y="148" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="700" fill="#1c1917">안전한 공간별 세척</text>
+      
+        <g transform="translate(66, 188)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">주방 기름때</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">중성세제 + 베이킹소다 / 알칼리 세정제</text>
+        </g>
+        <g transform="translate(66, 226)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">욕실 물때·석회</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">구연산수 (물 500ml + 구연산 1스푼)</text>
+        </g>
+        <g transform="translate(66, 264)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">실리콘·줄눈 곰팡이</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">젤형 락스 단독 도포 후 찬물 헹굼</text>
+        </g>
+        <g transform="translate(66, 302)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">마루·원목 바닥</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">중성세제 소량 희석 · 물기 꼭 짠 걸레</text>
+        </g>
+    
+    
+      <rect x="414" y="102" width="338" height="236" rx="8" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+      <rect x="414" y="102" width="338" height="58" rx="8" fill="#fee2e2"/>
+      <text x="432" y="125" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">위험·손상 주의</text>
+      <text x="432" y="148" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="700" fill="#1c1917">피해야 할 세제 사용</text>
+      
+        <g transform="translate(432, 188)">
+          <circle cx="7" cy="-4" r="3.5" fill="#b91c1c"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">락스 + 식초/구연산</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">염소가스 발생 — 절대 동시 사용 금지</text>
+        </g>
+        <g transform="translate(432, 226)">
+          <circle cx="7" cy="-4" r="3.5" fill="#b91c1c"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">대리석 + 산성 세제</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">표면 부식·광택 영구 손실</text>
+        </g>
+        <g transform="translate(432, 264)">
+          <circle cx="7" cy="-4" r="3.5" fill="#b91c1c"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">강화마루 + 스팀청소</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">이음매 수분 침투로 마루 부풀어 오름</text>
+        </g>
+        <g transform="translate(432, 302)">
+          <circle cx="7" cy="-4" r="3.5" fill="#b91c1c"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">인조대리석 + 철수세미</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">미세 스크래치에 오염물 착색 심화</text>
+        </g>
+    
+    <circle cx="400" cy="220" r="16" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.2"/>
+    <text x="400" y="225" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#57534e">VS</text>
+    
+    <rect x="48" y="348" width="704" height="34" rx="6" fill="#f5f5f2" stroke="#e5e2dc"/>
+       <text x="64" y="369" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" fill="#44403c">작업 중에는 반드시 창문을 열어 맞통풍을 유지하고 고무장갑·마스크를 착용하세요.</text>
+  </g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">강알칼리·염소계 세제를 무분별하게 섞으면 유독가스 발생 및 마감재 변색이 일어납니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

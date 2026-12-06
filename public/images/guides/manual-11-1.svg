@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="세탁기 쉰내·검은 이물질이 생기는 3대 핵심 부위">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">세탁기 오염 지점</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">세탁기 쉰내·검은 이물질이 생기는 3대 핵심 부위</text>
+  <g>
+    <rect x="44" y="102" width="420" height="278" rx="8" fill="url(#grid)" stroke="#e5e2dc" stroke-width="1.2"/>
+    <g transform="translate(44, 102)">
+    <rect x="78" y="34" width="164" height="196" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="1.8"/>
+    <rect x="92" y="48" width="136" height="22" rx="3" fill="#e2e8f0"/>
+    <circle cx="160" cy="144" r="54" fill="#e0ecff" stroke="#475569" stroke-width="8"/>
+    <circle cx="160" cy="144" r="38" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <rect x="190" y="196" width="32" height="22" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+    <line x1="228" y1="58" x2="264" y2="58" stroke="#2f5d50" stroke-width="1.5"/>
+    <text x="270" y="62" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="700" fill="#1c1917">① 세제 투입구 분리 세척</text>
+    <line x1="214" y1="136" x2="264" y2="124" stroke="#1e40af" stroke-width="1.5"/>
+    <text x="270" y="128" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="700" fill="#1e40af">② 고무 패킹 틈새 닦기</text>
+    <line x1="222" y1="206" x2="264" y2="200" stroke="#b45309" stroke-width="1.5"/>
+    <text x="270" y="204" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="700" fill="#b45309">③ 하단 배수 필터 청소</text>
+    <text x="210" y="256" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="700" fill="#2f5d50">월 1회 60℃ 통살균 · 세탁 후 도어 열어 습기 건조</text>
+  </g>
+    
+        <rect x="482" y="122" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="122" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="143" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">세제 투입구 서랍</text>
+        <text x="498" y="162" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">유연제 찌꺼기 고착 → 2주 1회 분리 세척</text>
+      
+        <rect x="482" y="184" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="184" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="205" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">도어 고무 패킹</text>
+        <text x="498" y="224" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">물 고임·흑곰팡이 → 세탁 후 마른 수건 닦기</text>
+      
+        <rect x="482" y="246" width="272" height="52" rx="6" fill="#fffbeb" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="246" width="4" height="52" rx="2" fill="#b45309"/>
+        <text x="498" y="267" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">하단 배수 필터</text>
+        <text x="498" y="286" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">머리카락·동전·보풀 → 월 1회 잔수 배출 청소</text>
+      
+        <rect x="482" y="308" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="308" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="329" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">통살균 권장 주기</text>
+        <text x="498" y="348" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">월 1회 60℃ 이상 온수 + 과탄산소다/전용세정제</text>
+      
+    <text x="482" y="376" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#2f5d50">세탁 완료 후 문과 세제통을 2시간 이상 열어 건조</text>
+  </g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">세탁조 안쪽만 돌려서는 부족하며 세제통·고무 패킹·하단 배수 필터를 함께 관리해야 합니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

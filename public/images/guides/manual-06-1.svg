@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="화장실 타일 줄눈 곰팡이 침투 구조와 제거 원리">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">줄눈 오염 단면</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">화장실 타일 줄눈 곰팡이 침투 구조와 제거 원리</text>
+  <g>
+    <rect x="44" y="102" width="420" height="278" rx="8" fill="url(#grid)" stroke="#e5e2dc" stroke-width="1.2"/>
+    <g transform="translate(44, 102)">
+    <rect x="36" y="54" width="140" height="74" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="214" y="54" width="140" height="74" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="36" y="148" width="140" height="74" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="214" y="148" width="140" height="74" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <rect x="176" y="54" width="38" height="168" fill="#44403c"/>
+    <rect x="36" y="128" width="318" height="20" fill="#44403c"/>
+    <rect x="180" y="60" width="30" height="156" fill="#d1fae5" opacity="0.85"/>
+    <text x="106" y="96" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" font-weight="600" fill="#334155">욕실 타일</text>
+    <text x="284" y="96" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" font-weight="600" fill="#334155">욕실 타일</text>
+    <text x="195" y="42" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="700" fill="#2f5d50">줄눈 (백시멘트 공극)</text>
+    <text x="195" y="248" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="700" fill="#1c1917">물기 제거 → 젤형 락스 도포 1~2시간 → 솔질·찬물 헹굼</text>
+    <text x="195" y="266" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#b91c1c">※ 뜨거운 물·산성 세제(식초/구연산) 혼합 절대 금지</text>
+  </g>
+    
+        <rect x="482" y="122" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="122" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="143" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">물기 완전 건조 필수</text>
+        <text x="498" y="162" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">젖은 상태 도포 시 락스 농도 희석됨</text>
+      
+        <rect x="482" y="184" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="184" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="205" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">젤형 락스 밀착</text>
+        <text x="498" y="224" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">액체보다 수직 벽면 흘러내림 방지</text>
+      
+        <rect x="482" y="246" width="272" height="52" rx="6" fill="#fffbeb" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="246" width="4" height="52" rx="2" fill="#b45309"/>
+        <text x="498" y="267" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">찬물 헹굼 원칙</text>
+        <text x="498" y="286" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">뜨거운 물 사용 시 염소 증기 자극</text>
+      
+        <rect x="482" y="308" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="308" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="329" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">재발 억제 습관</text>
+        <text x="498" y="348" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">샤워 후 스퀴지 물기 제거 + 환풍기 30분</text>
+      
+    <text x="482" y="376" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#2f5d50">산성 세제(식초·구연산)와 절대 혼합 금지</text>
+  </g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">백시멘트 줄눈은 미세 구멍이 많아 물기가 남으면 곰팡이 포자가 뿌리를 깊게 내립니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

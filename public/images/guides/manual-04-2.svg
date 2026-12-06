@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="파손 없이 짐 싸고 적재하는 4단계 요령">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">셀프 포장 체크</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">파손 없이 짐 싸고 적재하는 4단계 요령</text>
+  <g>
+        <rect x="48" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="48" y="112" width="162" height="6" rx="3" fill="#2f5d50"/>
+        <circle cx="76" cy="146" r="14" fill="#e8f0ed"/>
+        <text x="76" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">01</text>
+        <text x="98" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">분해</text>
+        <text x="62" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">가구 나사 별도 보관</text>
+        <line x1="62" y1="202" x2="196" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="62" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">분해 볼트 지퍼백에</text><text x="62" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">가구 본체에 테이핑</text>
+        <rect x="60" y="296" width="138" height="24" rx="4" fill="#e8f0ed"/><text x="129" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">분실 원천 차단</text>
+        <line x1="213" y1="222" x2="225" y2="222" stroke="#2f5d50" stroke-width="1.8" marker-end="url(#arrow)"/>
+      
+        <rect x="228" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="228" y="112" width="162" height="6" rx="3" fill="#2f5d50"/>
+        <circle cx="256" cy="146" r="14" fill="#e8f0ed"/>
+        <text x="256" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">02</text>
+        <text x="278" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">완충</text>
+        <text x="242" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">그릇은 세워서 포장</text>
+        <line x1="242" y1="202" x2="376" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="242" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">접시 사이 완충재</text><text x="242" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">눕히지 말고 수직 배치</text>
+        <rect x="240" y="296" width="138" height="24" rx="4" fill="#e8f0ed"/><text x="309" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">하중 파손 방지</text>
+        <line x1="393" y1="222" x2="405" y2="222" stroke="#2f5d50" stroke-width="1.8" marker-end="url(#arrow)"/>
+      
+        <rect x="408" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="408" y="112" width="162" height="6" rx="3" fill="#2f5d50"/>
+        <circle cx="436" cy="146" r="14" fill="#e8f0ed"/>
+        <text x="436" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">03</text>
+        <text x="458" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">분배</text>
+        <text x="422" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">무거운 짐은 소박스</text>
+        <line x1="422" y1="202" x2="556" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="422" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">책·서적은 우체국</text><text x="422" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">3~4호 소형 박스 사용</text>
+        <rect x="420" y="296" width="138" height="24" rx="4" fill="#e8f0ed"/><text x="489" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">박스당 15kg 이하</text>
+        <line x1="573" y1="222" x2="585" y2="222" stroke="#2f5d50" stroke-width="1.8" marker-end="url(#arrow)"/>
+      
+        <rect x="588" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="588" y="112" width="162" height="6" rx="3" fill="#2f5d50"/>
+        <circle cx="616" cy="146" r="14" fill="#e8f0ed"/>
+        <text x="616" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">04</text>
+        <text x="638" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">라벨</text>
+        <text x="602" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">옆면 위치 표기</text>
+        <line x1="602" y1="202" x2="736" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="602" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">윗면 아닌 측면에</text><text x="602" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">방 이름·파손주의 기재</text>
+        <rect x="600" y="296" width="138" height="24" rx="4" fill="#e8f0ed"/><text x="669" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">하차 배치 단축</text>
+        
+      <rect x="48" y="346" width="704" height="36" rx="6" fill="#f3f6f4" stroke="#d5e2dc" stroke-width="1"/>
+       <text x="64" y="369" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#2f5d50">핵심 기준</text>
+       <text x="130" y="369" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" fill="#292524">냉장고는 이동 중 냉매 오일이 쏠릴 수 있어 배치 후 최소 2시간 안정화 뒤 전원을 켜세요.</text></g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">책·그릇을 큰 박스에 가득 채우면 바닥이 터지거나 허리 부상 위험이 커집니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

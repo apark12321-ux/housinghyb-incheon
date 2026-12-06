@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="원룸·소형 이사 용달 차량 톤수별 적재량 비교">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">차량 적재 제원</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">원룸·소형 이사 용달 차량 톤수별 적재량 비교</text>
+  <g>
+    <rect x="44" y="102" width="420" height="278" rx="8" fill="url(#grid)" stroke="#e5e2dc" stroke-width="1.2"/>
+    <g transform="translate(44, 102)">
+    
+      <text x="34" y="54" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#64748b">다마스 (0.45t)</text>
+      <rect x="34" y="62" width="120" height="32" rx="4" fill="#64748b" opacity="0.16" stroke="#64748b" stroke-width="1.6"/>
+      <text x="44" y="83" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" font-weight="600" fill="#1c1917">1.6×1.1m · 박스 10~15개</text>
+    
+      <text x="34" y="124" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1e40af">라보 (0.5t)</text>
+      <rect x="34" y="132" width="175" height="32" rx="4" fill="#1e40af" opacity="0.16" stroke="#1e40af" stroke-width="1.6"/>
+      <text x="44" y="153" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" font-weight="600" fill="#1c1917">2.2×1.4m · 소형 가전+박스</text>
+    
+      <text x="34" y="194" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#2f5d50">1톤 카고 (추천)</text>
+      <rect x="34" y="202" width="255" height="32" rx="4" fill="#2f5d50" opacity="0.16" stroke="#2f5d50" stroke-width="1.6"/>
+      <text x="44" y="223" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" font-weight="600" fill="#1c1917">2.8×1.6m · 원룸·침대·냉장고</text>
+    
+    <text x="210" y="258" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="700" fill="#b45309">매트리스(Q)·행거·책상 포함 시 1톤 차량 선택이 안전</text>
+  </g>
+    
+        <rect x="482" y="122" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="122" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="143" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">다마스 (0.45톤)</text>
+        <text x="498" y="162" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">대형 가구 없음 · 우체국 5호 박스 10~15개</text>
+      
+        <rect x="482" y="184" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="184" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="205" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">라보 (0.5톤)</text>
+        <text x="498" y="224" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">소형 냉장고·행거·책상 + 박스 15개 내외</text>
+      
+        <rect x="482" y="246" width="272" height="52" rx="6" fill="#fffbeb" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="246" width="4" height="52" rx="2" fill="#b45309"/>
+        <text x="498" y="267" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">1톤 카고 (가장 보편)</text>
+        <text x="498" y="286" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">원룸 풀옵션·매트리스(Q)·세탁기·박스 25개+</text>
+      
+        <rect x="482" y="308" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="308" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="329" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">1톤 호루·탑차</text>
+        <text x="498" y="348" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">우천 시 방수 안전 · 높이 제한 1.6~1.8m 확인</text>
+      
+    <text x="482" y="376" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#2f5d50">전체 짐 사진 3~4장을 기사님께 사전 전송</text>
+  </g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">짐이 적다고 다마스를 불렀다가 침대·행거가 안 실리면 당일 차량 교체 비용이 2배로 듭니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

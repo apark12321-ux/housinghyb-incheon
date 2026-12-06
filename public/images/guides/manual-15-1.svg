@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="강마루·강화마루·장판 구조 차이와 보수 방식">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">바닥재 물성 비교</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">강마루·강화마루·장판 구조 차이와 보수 방식</text>
+  <g>
+    <rect x="44" y="102" width="420" height="278" rx="8" fill="url(#grid)" stroke="#e5e2dc" stroke-width="1.2"/>
+    <g transform="translate(44, 102)">
+    
+      <rect x="26" y="42" width="114" height="176" rx="7" fill="#ffffff" stroke="#57534e" stroke-width="1.4"/>
+      <rect x="26" y="42" width="114" height="36" rx="7" fill="#e8f0ed"/>
+      <text x="83" y="65" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">강마루</text>
+      <rect x="40" y="92" width="86" height="16" fill="#2f5d50" opacity="0.25"/>
+      <rect x="40" y="110" width="86" height="24" fill="#d6d3d1"/>
+      <text x="83" y="158" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" font-weight="600" fill="#44403c">합판 코어+접착</text>
+      <text x="83" y="180" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#2f5d50">보수용 왁스·퍼티</text>
+    
+      <rect x="152" y="42" width="114" height="176" rx="7" fill="#ffffff" stroke="#57534e" stroke-width="1.4"/>
+      <rect x="152" y="42" width="114" height="36" rx="7" fill="#fef3c7"/>
+      <text x="209" y="65" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#b45309">강화마루</text>
+      <rect x="166" y="92" width="86" height="16" fill="#b45309" opacity="0.25"/>
+      <rect x="166" y="110" width="86" height="24" fill="#d6d3d1"/>
+      <text x="209" y="158" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" font-weight="600" fill="#44403c">HDF 코어+클릭</text>
+      <text x="209" y="180" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#b45309">습기 엄금·틈새 보강</text>
+    
+      <rect x="278" y="42" width="114" height="176" rx="7" fill="#ffffff" stroke="#57534e" stroke-width="1.4"/>
+      <rect x="278" y="42" width="114" height="36" rx="7" fill="#e0ecff"/>
+      <text x="335" y="65" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1e40af">PVC 장판</text>
+      <rect x="292" y="92" width="86" height="16" fill="#1e40af" opacity="0.25"/>
+      <rect x="292" y="110" width="86" height="24" fill="#d6d3d1"/>
+      <text x="335" y="158" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" font-weight="600" fill="#44403c">연질 시트</text>
+      <text x="335" y="180" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#1e40af">열풍 복원·조각 땜질</text>
+    
+    <text x="210" y="250" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="700" fill="#1c1917">찍힘 복원: 색조 왁스 열융착 후 평탄 스크래퍼로 마감</text>
+  </g>
+    
+        <rect x="482" y="122" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="122" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="143" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">강마루 (합판+접착)</text>
+        <text x="498" y="162" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">열전도 우수 · 찍힘은 색상 왁스·퍼티 복원</text>
+      
+        <rect x="482" y="184" width="272" height="52" rx="6" fill="#fffbeb" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="184" width="4" height="52" rx="2" fill="#b45309"/>
+        <text x="498" y="205" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">강화마루 (HDF+클릭)</text>
+        <text x="498" y="224" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">물기에 매우 취약 · 스팀청소기 절대 금지</text>
+      
+        <rect x="482" y="246" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="246" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="267" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">PVC 장판 (시트)</text>
+        <text x="498" y="286" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">눌림 자국은 드라이기 온풍·젖은 수건 복원</text>
+      
+        <rect x="482" y="308" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="308" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="329" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">원상복구 분쟁 예방</text>
+        <text x="498" y="348" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">가구 다리 펠트 패드·의자 매트 사전 부착</text>
+      
+    <text x="482" y="376" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#2f5d50">찍힘 부위 수분 침투 전 빠르게 왁스로 밀봉</text>
+  </g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">바닥재 종류에 따라 수분 허용치와 복원 재료가 완전히 다르므로 먼저 재질을 파악해야 합니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

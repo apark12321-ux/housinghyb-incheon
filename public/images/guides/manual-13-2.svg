@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="제조사 공식 센터 vs 사설 전문점 장단점 비교">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">업체 선택 비교</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">제조사 공식 센터 vs 사설 전문점 장단점 비교</text>
+  <g>
+    
+      <rect x="48" y="102" width="338" height="236" rx="8" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+      <rect x="48" y="102" width="338" height="58" rx="8" fill="#e8f0ed"/>
+      <text x="66" y="125" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">정찰제 · 무상 A/S 보증</text>
+      <text x="66" y="148" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="700" fill="#1c1917">제조사 공식 서비스센터</text>
+      
+        <g transform="translate(66, 188)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">비용 투명성</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">표준 단가표 공개 · 임의 추가금 적음</text>
+        </g>
+        <g transform="translate(66, 226)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">부품·시공</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">정품 배관·자재 사용 · 진공 표준 준수</text>
+        </g>
+        <g transform="translate(66, 264)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">사후 관리</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">설치 하자 1~2년 공식 무상 보증</text>
+        </g>
+        <g transform="translate(66, 302)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">단점</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">사설 대비 20~30% 높고 성수기 대기 길음</text>
+        </g>
+    
+    
+      <rect x="414" y="102" width="338" height="236" rx="8" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+      <rect x="414" y="102" width="338" height="58" rx="8" fill="#e0ecff"/>
+      <text x="432" y="125" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#1e40af">빠른 일정 · 합리적 비용</text>
+      <text x="432" y="148" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="700" fill="#1c1917">검증된 사설 이전 전문점</text>
+      
+        <g transform="translate(432, 188)">
+          <circle cx="7" cy="-4" r="3.5" fill="#1e40af"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">비용 장점</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">기본 설치비 저렴 · 당일/주말 유연 일정</text>
+        </g>
+        <g transform="translate(432, 226)">
+          <circle cx="7" cy="-4" r="3.5" fill="#1e40af"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">주의 항목</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">저가 미끼 견적 후 현장 냉매·배관 과청구</text>
+        </g>
+        <g transform="translate(432, 264)">
+          <circle cx="7" cy="-4" r="3.5" fill="#1e40af"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">필수 확인</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">진공펌프 지참 여부·배관 재질(동관) 명시</text>
+        </g>
+        <g transform="translate(432, 302)">
+          <circle cx="7" cy="-4" r="3.5" fill="#1e40af"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">영수증</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">하자 보증 기간 기재된 견적서·영수증 보관</text>
+        </g>
+    
+    <circle cx="400" cy="220" r="16" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.2"/>
+    <text x="400" y="225" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#57534e">VS</text>
+    
+    <rect x="48" y="348" width="704" height="34" rx="6" fill="#f5f5f2" stroke="#e5e2dc"/>
+       <text x="64" y="369" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" fill="#44403c">설치 직후 18℃ 강풍으로 20분 이상 가동해 배수 호스 물빠짐과 실내기 냉기 온도를 꼭 확인하세요.</text>
+  </g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">성수기(5~8월)에는 공식 센터 대기가 길어지므로 최소 2~3주 전 예약하는 것이 안전합니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

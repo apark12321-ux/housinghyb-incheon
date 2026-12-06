@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="겨울철 창문 결로·곰팡이 줄이는 4단계 관리법">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">결로 예방 루틴</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">겨울철 창문 결로·곰팡이 줄이는 4단계 관리법</text>
+  <g>
+        <rect x="48" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="48" y="112" width="162" height="6" rx="3" fill="#2f5d50"/>
+        <circle cx="76" cy="146" r="14" fill="#e8f0ed"/>
+        <text x="76" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">01</text>
+        <text x="98" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">환기</text>
+        <text x="62" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">1일 2회 5~10분</text>
+        <line x1="62" y1="202" x2="196" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="62" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">오전·저녁 마주보는</text><text x="62" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">창문 열어 습기 배출</text>
+        <rect x="60" y="296" width="138" height="24" rx="4" fill="#e8f0ed"/><text x="129" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">난방 손실 최소</text>
+        <line x1="213" y1="222" x2="225" y2="222" stroke="#2f5d50" stroke-width="1.8" marker-end="url(#arrow)"/>
+      
+        <rect x="228" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="228" y="112" width="162" height="6" rx="3" fill="#2f5d50"/>
+        <circle cx="256" cy="146" r="14" fill="#e8f0ed"/>
+        <text x="256" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">02</text>
+        <text x="278" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">단열</text>
+        <text x="242" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">단열 시트·문풍지</text>
+        <line x1="242" y1="202" x2="376" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="242" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">창유리 단열 에어캡</text><text x="242" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">창틀 틈새 모헤어 보강</text>
+        <rect x="240" y="296" width="138" height="24" rx="4" fill="#e8f0ed"/><text x="309" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">표면 온도 +3℃</text>
+        <line x1="393" y1="222" x2="405" y2="222" stroke="#2f5d50" stroke-width="1.8" marker-end="url(#arrow)"/>
+      
+        <rect x="408" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="408" y="112" width="162" height="6" rx="3" fill="#b45309"/>
+        <circle cx="436" cy="146" r="14" fill="#fef3c7"/>
+        <text x="436" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#b45309">03</text>
+        <text x="458" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">습도</text>
+        <text x="422" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">습도계 45% 관리</text>
+        <line x1="422" y1="202" x2="556" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="422" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">요리·샤워 후 환풍기</text><text x="422" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">실내 빨래 건조 자제</text>
+        <rect x="420" y="296" width="138" height="24" rx="4" fill="#fef3c7"/><text x="489" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#b45309">이슬점 도달 차단</text>
+        <line x1="573" y1="222" x2="585" y2="222" stroke="#2f5d50" stroke-width="1.8" marker-end="url(#arrow)"/>
+      
+        <rect x="588" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="588" y="112" width="162" height="6" rx="3" fill="#2f5d50"/>
+        <circle cx="616" cy="146" r="14" fill="#e8f0ed"/>
+        <text x="616" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">04</text>
+        <text x="638" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">건조</text>
+        <text x="602" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">아침 물기 닦기</text>
+        <line x1="602" y1="202" x2="736" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="602" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">스퀴지·결로 흡수 테이프</text><text x="602" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">창틀 고인 물 제거</text>
+        <rect x="600" y="296" width="138" height="24" rx="4" fill="#e8f0ed"/><text x="669" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">곰팡이 원천 예방</text>
+        
+      <rect x="48" y="346" width="704" height="36" rx="6" fill="#f3f6f4" stroke="#d5e2dc" stroke-width="1"/>
+       <text x="64" y="369" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#2f5d50">핵심 기준</text>
+       <text x="130" y="369" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" fill="#292524">결로 흡수 테이프는 젖은 채 방치하면 오히려 곰팡이가 피므로 2~3주마다 교체하는 것이 좋습니다.</text></g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">추운 날에도 하루 2번 짧은 맞통풍 환기를 해야 실내 절대 습도가 떨어집니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

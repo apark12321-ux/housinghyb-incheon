@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="일반 용달(운송만) vs 반포장 용달 비용·역할">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">서비스 유형 비교</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">일반 용달(운송만) vs 반포장 용달 비용·역할</text>
+  <g>
+    
+      <rect x="48" y="102" width="338" height="236" rx="8" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+      <rect x="48" y="102" width="338" height="58" rx="8" fill="#e8f0ed"/>
+      <text x="66" y="125" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">가장 저렴 · 체력 여유 시</text>
+      <text x="66" y="148" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="700" fill="#1c1917">단순 운송 (일반 용달)</text>
+      
+        <g transform="translate(66, 188)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">기사님 역할</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">차량 적재함 정리 및 운송만 담당</text>
+        </g>
+        <g transform="translate(66, 226)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">본인 역할</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">1층 차량 앞까지 짐 운반 및 하차</text>
+        </g>
+        <g transform="translate(66, 264)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">예상 비용</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">단거리 기준 5만~8만 원대</text>
+        </g>
+        <g transform="translate(66, 302)">
+          <circle cx="7" cy="-4" r="3.5" fill="#2f5d50"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">추천 대상</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">지인 도움 가능 · 엘리베이터 있는 원룸</text>
+        </g>
+    
+    
+      <rect x="414" y="102" width="338" height="236" rx="8" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+      <rect x="414" y="102" width="338" height="58" rx="8" fill="#e0ecff"/>
+      <text x="432" y="125" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#1e40af">혼자 이사 · 가전 포함 시</text>
+      <text x="432" y="148" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" font-weight="700" fill="#1c1917">기사 도움 / 반포장 용달</text>
+      
+        <g transform="translate(432, 188)">
+          <circle cx="7" cy="-4" r="3.5" fill="#1e40af"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">기사님 역할</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">집 안↔차량 함께 운반 (큰 짐 포장 포함)</text>
+        </g>
+        <g transform="translate(432, 226)">
+          <circle cx="7" cy="-4" r="3.5" fill="#1e40af"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">본인 역할</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">잔짐 박스 포장 + 하차 후 직접 정리</text>
+        </g>
+        <g transform="translate(432, 264)">
+          <circle cx="7" cy="-4" r="3.5" fill="#1e40af"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">예상 비용</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">1톤 기준 12만~25만 원대 (층수·거리별)</text>
+        </g>
+        <g transform="translate(432, 302)">
+          <circle cx="7" cy="-4" r="3.5" fill="#1e40af"/>
+          <text x="18" y="0" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#1c1917">체크 사항</text>
+          <text x="18" y="16" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">계단 3층 이상·주차장 거리 멀면 추가금 협의</text>
+        </g>
+    
+    <circle cx="400" cy="220" r="16" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.2"/>
+    <text x="400" y="225" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#57534e">VS</text>
+    
+    <rect x="48" y="348" width="704" height="34" rx="6" fill="#f5f5f2" stroke="#e5e2dc"/>
+       <text x="64" y="369" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" fill="#44403c">추가 요금 방지 팁: 큰 가전·가구 목록과 출·도착지 계단/엘리베이터 여부를 문자로 확정하세요.</text>
+  </g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">기사님 도움 범위와 계단 층수·엘리베이터 유무를 미리 합의해야 추가금 다툼이 없습니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

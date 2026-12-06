@@ -15,7 +15,7 @@ dotenv.config();
 const app = express();
 const PORT = 3000;
 const SITE_URL = "https://zip9.kr";
-const BLOG_NAME = "집구 기록장";
+const BLOG_NAME = "이사·집관리 노트";
 const BLOG_DESC =
   "이사와 자취, 집 안 크고 작은 수리를 겪으며 직접 정리해 둔 생활 메모입니다.";
 
@@ -155,7 +155,8 @@ function injectMeta(
   description: string,
   canonical: string,
   ogType: string,
-  robots = "index, follow"
+  robots = "index, follow",
+  ogImage?: string
 ): string {
   let out = html;
   out = out.replace(
@@ -190,6 +191,12 @@ function injectMeta(
     /<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/i,
     `<meta property="og:type" content="${htmlEscape(ogType)}" />`
   );
+  if (ogImage) {
+    out = out.replace(
+      "</head>",
+      `  <meta property="og:image" content="${htmlEscape(ogImage)}" />\n</head>`
+    );
+  }
   return out;
 }
 
@@ -253,7 +260,8 @@ async function startServer() {
         ssrProps.meta.description,
         ssrProps.meta.canonical,
         ssrProps.meta.ogType,
-        ssrProps.meta.robots
+        ssrProps.meta.robots,
+        ssrProps.meta.ogImage
       );
 
       if (ssrProps.jsonLd) {

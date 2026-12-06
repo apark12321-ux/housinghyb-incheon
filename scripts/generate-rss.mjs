@@ -8,7 +8,7 @@ const ROOT = resolve(__dirname, "..");
 const DIST = resolve(ROOT, "dist");
 const PUBLIC = resolve(ROOT, "public");
 const SITE_URL = "https://zip9.kr";
-const BLOG_NAME = "집구 기록장";
+const BLOG_NAME = "이사·집관리 노트";
 const BLOG_DESC = "이사와 자취, 집 안 크고 작은 수리를 겪으며 직접 정리해 둔 생활 메모입니다.";
 
 function xmlEscape(str) {

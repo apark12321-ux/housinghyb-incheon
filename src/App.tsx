@@ -5,9 +5,13 @@ import {
   BLOG_CATEGORIES,
   getActiveManualArticles,
 } from "./data/manual-articles";
+import {
+  getArticleMedia,
+  enhanceArticleContentWithImages,
+} from "./data/article-media";
 
 const POSTS_PER_PAGE = 10;
-const BLOG_NAME = "집구 기록장";
+const BLOG_NAME = "이사·집관리 노트";
 const BLOG_DESC =
   "이사와 자취, 집 안 크고 작은 수리를 겪으며 직접 정리해 둔 생활 메모입니다.";
 const CONTACT_EMAIL = "apark12321@gmail.com";
@@ -132,6 +136,19 @@ export default function App() {
     );
   }, [activeSlug, articles]);
 
+  const activeMedia = useMemo(
+    () => (activeArticle ? getArticleMedia(activeArticle.id) : null),
+    [activeArticle]
+  );
+
+  const enhancedBodyHtml = useMemo(
+    () =>
+      activeArticle
+        ? enhanceArticleContentWithImages(activeArticle.id, activeArticle.content)
+        : "",
+    [activeArticle]
+  );
+
   const filteredArticles = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
     return articles.filter((a) => {
@@ -203,7 +220,7 @@ export default function App() {
     } else if (selectedCategory !== "전체") {
       document.title = `${selectedCategory} — ${BLOG_NAME}`;
     } else {
-      document.title = `${BLOG_NAME} — 이사와 집 관리 생활 메모`;
+      document.title = `${BLOG_NAME} — 이사와 집 안 생활 기록`;
     }
   }, [activeArticle, staticPage, selectedCategory]);
 
@@ -415,6 +432,24 @@ export default function App() {
               </div>
             </div>
 
+            {/* Matched Editorial Photo (when available) */}
+            {activeMedia?.heroPhoto && (
+              <figure className="mb-8">
+                <img
+                  src={activeMedia.heroPhoto.src}
+                  alt={activeMedia.heroPhoto.alt}
+                  width={800}
+                  height={450}
+                  loading="eager"
+                  referrerPolicy="no-referrer"
+                  className="block w-full h-auto rounded-lg border border-stone-200 bg-[#f7f6f2] object-cover"
+                />
+                <figcaption className="mt-2.5 text-xs text-stone-500 text-center leading-relaxed">
+                  {activeMedia.heroPhoto.caption}
+                </figcaption>
+              </figure>
+            )}
+
             {/* Quiet Summary Box */}
             {activeArticle.summary && activeArticle.summary.length > 0 && (
               <section
@@ -432,10 +467,10 @@ export default function App() {
               </section>
             )}
 
-            {/* Article Body */}
+            {/* Article Body with Section-Matched Editorial Figures */}
             <div
               className="post-prose"
-              dangerouslySetInnerHTML={{ __html: activeArticle.content }}
+              dangerouslySetInnerHTML={{ __html: enhancedBodyHtml }}
             />
 
             {/* FAQ Section */}
@@ -518,7 +553,7 @@ export default function App() {
             </header>
             <div className="space-y-5 text-[0.98rem] text-stone-700 leading-[1.88]">
               <p>
-                안녕하세요. <strong>{BLOG_NAME}(zip9.kr)</strong>은 혼자 살며
+                안녕하세요. <strong>{BLOG_NAME}(zip9.kr)</strong>는 혼자 살며
                 여러 번 이사를 다니고, 낡은 집을 직접 관리하면서 알게 된 크고
                 작은 생활 정보를 차곡차곡 적어 두는 개인 블로그입니다.
               </p>
@@ -593,7 +628,7 @@ export default function App() {
                   1. 개인정보 수집 여부
                 </h2>
                 <p>
-                  {BLOG_NAME}(https://zip9.kr)은 별도의 회원가입이나 로그인
+                  {BLOG_NAME}(https://zip9.kr)는 별도의 회원가입이나 로그인
                   기능이 없는 개인 블로그이며, 방문자의 이름·전화번호 등
                   개인정보를 직접 수집하거나 저장하지 않습니다.
                 </p>
@@ -710,31 +745,49 @@ export default function App() {
               </div>
             ) : (
               <ul className="divide-y divide-stone-200">
-                {paginatedArticles.map((article) => (
-                  <li key={article.id} className="py-7 first:pt-8">
-                    <a
-                      href={`/post/${encodeURIComponent(article.slug)}`}
-                      onClick={(e) => goArticle(article.slug, e)}
-                      className="group block space-y-2"
-                    >
-                      <div className="flex items-center gap-2 text-xs text-stone-500 tabular-nums">
-                        <time dateTime={article.publishedAt}>
-                          {formatDate(article.publishedAt)}
-                        </time>
-                        <span aria-hidden="true">·</span>
-                        <span>{article.category}</span>
-                        <span aria-hidden="true">·</span>
-                        <span>{article.readTime}</span>
-                      </div>
-                      <h2 className="font-serif text-lg sm:text-[1.25rem] font-bold text-stone-900 group-hover:text-[#2f5d50] transition-colors leading-snug">
-                        {article.title}
-                      </h2>
-                      <p className="text-sm text-stone-600 leading-relaxed line-clamp-2">
-                        {article.summary[0]}
-                      </p>
-                    </a>
-                  </li>
-                ))}
+                {paginatedArticles.map((article) => {
+                  const media = getArticleMedia(article.id);
+                  return (
+                    <li key={article.id} className="py-7 first:pt-8">
+                      <a
+                        href={`/post/${encodeURIComponent(article.slug)}`}
+                        onClick={(e) => goArticle(article.slug, e)}
+                        className="group flex items-start justify-between gap-4 sm:gap-6"
+                      >
+                        <div className="min-w-0 flex-1 space-y-2">
+                          <div className="flex items-center gap-2 text-xs text-stone-500 tabular-nums">
+                            <time dateTime={article.publishedAt}>
+                              {formatDate(article.publishedAt)}
+                            </time>
+                            <span aria-hidden="true">·</span>
+                            <span>{article.category}</span>
+                            <span aria-hidden="true">·</span>
+                            <span>{article.readTime}</span>
+                          </div>
+                          <h2 className="font-serif text-lg sm:text-[1.22rem] font-bold text-stone-900 group-hover:text-[#2f5d50] transition-colors leading-snug">
+                            {article.title}
+                          </h2>
+                          <p className="text-sm text-stone-600 leading-relaxed line-clamp-2">
+                            {article.summary[0]}
+                          </p>
+                        </div>
+                        {media && (
+                          <div className="w-28 h-20 sm:w-40 sm:h-[104px] rounded-md overflow-hidden border border-stone-200 bg-[#f7f6f2] shrink-0 mt-1">
+                            <img
+                              src={media.thumbnail.src}
+                              alt={media.thumbnail.alt}
+                              width={160}
+                              height={104}
+                              loading="lazy"
+                              referrerPolicy="no-referrer"
+                              className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                            />
+                          </div>
+                        )}
+                      </a>
+                    </li>
+                  );
+                })}
               </ul>
             )}
 

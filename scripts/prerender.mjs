@@ -57,6 +57,13 @@ function renderWithTemplate(template, ssrProps) {
     `<meta property="og:type" content="${htmlEscape(ssrProps.meta.ogType)}" />`
   );
 
+  if (ssrProps.meta.ogImage) {
+    html = html.replace(
+      "</head>",
+      `  <meta property="og:image" content="${htmlEscape(ssrProps.meta.ogImage)}" />\n</head>`
+    );
+  }
+
   if (ssrProps.jsonLd) {
     html = html.replace(
       "</head>",

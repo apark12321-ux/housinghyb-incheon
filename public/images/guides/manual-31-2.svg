@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="석고보드에 토글볼트로 선반 튼튼하게 다는 4단계">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">정밀 시공 순서</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">석고보드에 토글볼트로 선반 튼튼하게 다는 4단계</text>
+  <g>
+        <rect x="48" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="48" y="112" width="162" height="6" rx="3" fill="#b45309"/>
+        <circle cx="76" cy="146" r="14" fill="#fef3c7"/>
+        <text x="76" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#b45309">01</text>
+        <text x="98" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">탐지</text>
+        <text x="62" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">전선·스터드 위치 확인</text>
+        <line x1="62" y1="202" x2="196" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="62" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">콘센트 수직선 피하기</text><text x="62" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">스터드 탐지기·자석 확인</text>
+        <rect x="60" y="296" width="138" height="24" rx="4" fill="#fef3c7"/><text x="129" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#b45309">전선 파손 차단</text>
+        <line x1="213" y1="222" x2="225" y2="222" stroke="#2f5d50" stroke-width="1.8" marker-end="url(#arrow)"/>
+      
+        <rect x="228" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="228" y="112" width="162" height="6" rx="3" fill="#2f5d50"/>
+        <circle cx="256" cy="146" r="14" fill="#e8f0ed"/>
+        <text x="256" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">02</text>
+        <text x="278" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">타공</text>
+        <text x="242" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">수평 표시 후 규격 타공</text>
+        <line x1="242" y1="202" x2="376" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="242" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">수평계로 연필 표시</text><text x="242" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">접힌 날개 직경 맞춤 드릴</text>
+        <rect x="240" y="296" width="138" height="24" rx="4" fill="#e8f0ed"/><text x="309" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">구멍 과확대 주의</text>
+        <line x1="393" y1="222" x2="405" y2="222" stroke="#2f5d50" stroke-width="1.8" marker-end="url(#arrow)"/>
+      
+        <rect x="408" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="408" y="112" width="162" height="6" rx="3" fill="#2f5d50"/>
+        <circle cx="436" cy="146" r="14" fill="#e8f0ed"/>
+        <text x="436" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">03</text>
+        <text x="458" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">삽입</text>
+        <text x="422" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">브래킷 통과·날개 전개</text>
+        <line x1="422" y1="202" x2="556" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="422" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">선반 브래킷에 볼트 결합</text><text x="422" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">벽 삽입 후 '딱' 펼침 확인</text>
+        <rect x="420" y="296" width="138" height="24" rx="4" fill="#e8f0ed"/><text x="489" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">먼저 브래킷 결합</text>
+        <line x1="573" y1="222" x2="585" y2="222" stroke="#2f5d50" stroke-width="1.8" marker-end="url(#arrow)"/>
+      
+        <rect x="588" y="112" width="162" height="220" rx="7" fill="#fafaf8" stroke="#e5e2dc" stroke-width="1.2"/>
+        <rect x="588" y="112" width="162" height="6" rx="3" fill="#2f5d50"/>
+        <circle cx="616" cy="146" r="14" fill="#e8f0ed"/>
+        <text x="616" y="151" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#2f5d50">04</text>
+        <text x="638" y="151" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#78716c">체결</text>
+        <text x="602" y="190" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="14" font-weight="700" fill="#1c1917">앞으로 당기며 조임</text>
+        <line x1="602" y1="202" x2="736" y2="202" stroke="#e7e5e4" stroke-width="1"/>
+        <text x="602" y="226" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">볼트를 몸쪽으로 당긴 채</text><text x="602" y="246" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" fill="#57534e">드라이버로 단단히 고정</text>
+        <rect x="600" y="296" width="138" height="24" rx="4" fill="#e8f0ed"/><text x="669" y="312" text-anchor="middle" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">하중 분산 확인</text>
+        
+      <rect x="48" y="346" width="704" height="36" rx="6" fill="#f3f6f4" stroke="#d5e2dc" stroke-width="1"/>
+       <text x="64" y="369" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="600" fill="#2f5d50">핵심 기준</text>
+       <text x="130" y="369" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" fill="#292524">이사 나갈 때 작은 타공 구멍은 석고 퍼티(핸디코트)로 메우고 사포질한 뒤 부분 도배로 깔끔히 복구할 수 있습니다.</text></g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">볼트를 벽 뒤로 밀어 넣은 뒤 반드시 앞으로 당기면서 조여야 날개가 석고보드 뒷면에 밀착됩니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

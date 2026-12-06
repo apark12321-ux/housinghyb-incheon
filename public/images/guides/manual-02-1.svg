@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="이사 당일 전기·가스·수도 계량기 확인 포인트">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">공과금 정산 구조</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">이사 당일 전기·가스·수도 계량기 확인 포인트</text>
+  <g>
+    <rect x="44" y="102" width="420" height="278" rx="8" fill="url(#grid)" stroke="#e5e2dc" stroke-width="1.2"/>
+    <g transform="translate(44, 102)">
+    
+      <rect x="26" y="38" width="114" height="148" rx="8" fill="#ffffff" stroke="#57534e" stroke-width="1.5"/>
+      <rect x="26" y="38" width="114" height="34" rx="8" fill="#fef3c7"/>
+      <text x="83" y="60" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#b45309">전기 계량기</text>
+      <rect x="38" y="88" width="90" height="32" rx="4" fill="#1c1917"/>
+      <text x="83" y="109" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#a7f3d0">04821 kWh</text>
+      <text x="83" y="144" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" font-weight="600" fill="#44403c">당일 지침 촬영</text>
+      <text x="83" y="164" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#78716c">한전 123</text>
+    
+      <rect x="152" y="38" width="114" height="148" rx="8" fill="#ffffff" stroke="#57534e" stroke-width="1.5"/>
+      <rect x="152" y="38" width="114" height="34" rx="8" fill="#e8f0ed"/>
+      <text x="209" y="60" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#2f5d50">도시가스</text>
+      <rect x="164" y="88" width="90" height="32" rx="4" fill="#1c1917"/>
+      <text x="209" y="109" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#a7f3d0">1205.4 m³</text>
+      <text x="209" y="144" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" font-weight="600" fill="#44403c">당일 지침 촬영</text>
+      <text x="209" y="164" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#78716c">관할 도시가스</text>
+    
+      <rect x="278" y="38" width="114" height="148" rx="8" fill="#ffffff" stroke="#57534e" stroke-width="1.5"/>
+      <rect x="278" y="38" width="114" height="34" rx="8" fill="#e0ecff"/>
+      <text x="335" y="60" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12" font-weight="700" fill="#1e40af">수도 계량기</text>
+      <rect x="290" y="88" width="90" height="32" rx="4" fill="#1c1917"/>
+      <text x="335" y="109" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#a7f3d0">00319 m³</text>
+      <text x="335" y="144" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" font-weight="600" fill="#44403c">당일 지침 촬영</text>
+      <text x="335" y="164" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#78716c">관리실·수도사업소</text>
+    
+    <rect x="26" y="206" width="366" height="48" rx="6" fill="#fef2f2" stroke="#fecaca" stroke-width="1.2"/>
+    <text x="209" y="226" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#b91c1c">자동이체 해지 필수 (전출 당일)</text>
+    <text x="209" y="244" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" fill="#7f1d1d">계좌·카드 자동납부 미해지 시 다음 세입자 요금 이중 출금 주의</text>
+  </g>
+    
+        <rect x="482" y="122" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="122" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="143" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">전기요금 (한전 123)</text>
+        <text x="498" y="162" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">계량기 검침 숫자 통보 후 즉시 납부</text>
+      
+        <rect x="482" y="184" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="184" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="205" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">도시가스 (관할사)</text>
+        <text x="498" y="224" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">철거 예약 2~3일 전 · 마감캡 설치</text>
+      
+        <rect x="482" y="246" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="246" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="267" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">수도·관리비 정산</text>
+        <text x="498" y="286" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">아파트 관리실 일할 계산 및 완납 영수증</text>
+      
+        <rect x="482" y="308" width="272" height="52" rx="6" fill="#fffbeb" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="308" width="4" height="52" rx="2" fill="#b45309"/>
+        <text x="498" y="329" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">장기수선충당금</text>
+        <text x="498" y="348" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">임차인 퇴거 시 임대인에게 반환 청구</text>
+      
+    <text x="482" y="376" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#2f5d50">자동이체는 반드시 전출 당일 직접 해지</text>
+  </g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">전출 직전 계량기 숫자를 날짜가 보이게 촬영해 두면 추후 정산 오차를 예방할 수 있습니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

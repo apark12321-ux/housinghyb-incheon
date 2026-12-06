@@ -3,12 +3,17 @@ import {
   BLOG_CATEGORIES,
   getActiveManualArticles,
 } from "../data/manual-articles";
+import {
+  getArticleMedia,
+  enhanceArticleContentWithImages,
+} from "../data/article-media";
 
 export interface ServerSideMeta {
   title: string;
   description: string;
   canonical: string;
   ogType: string;
+  ogImage?: string;
   robots?: string;
 }
 
@@ -30,8 +35,8 @@ export interface ServerSideProps {
 }
 
 const SITE_URL = "https://zip9.kr";
-const BLOG_NAME = "집구 기록장";
-const BLOG_TITLE = "집구 기록장 — 이사와 집 관리 생활 메모";
+const BLOG_NAME = "이사·집관리 노트";
+const BLOG_TITLE = "이사·집관리 노트 — 이사와 집 안 생활 기록";
 const BLOG_DESC =
   "이사와 자취, 집 안 크고 작은 수리를 겪으며 직접 정리해 둔 생활 메모입니다.";
 const CONTACT_EMAIL = "apark12321@gmail.com";
@@ -191,6 +196,15 @@ export function getServerSideProps(
       )
       .join("");
 
+    const media = getArticleMedia(article.id);
+    const enhancedHtml = enhanceArticleContentWithImages(
+      article.id,
+      article.content
+    );
+    const heroPhotoHtml = media?.heroPhoto
+      ? `<figure class="mb-8"><img src="${htmlEscape(media.heroPhoto.src)}" alt="${htmlEscape(media.heroPhoto.alt)}" width="800" height="450" loading="eager" referrerpolicy="no-referrer" class="block w-full h-auto rounded-lg border border-stone-200 bg-[#f7f6f2] object-cover" /><figcaption class="mt-2.5 text-xs text-stone-500 text-center leading-relaxed">${htmlEscape(media.heroPhoto.caption)}</figcaption></figure>`
+      : "";
+
     const mainHtml = `
       <article class="max-w-[720px] mx-auto">
         <header class="mb-8 pb-6 border-b border-stone-200">
@@ -208,11 +222,12 @@ export function getServerSideProps(
             <span>읽는 시간 ${htmlEscape(article.readTime)}</span>
           </div>
         </header>
+        ${heroPhotoHtml}
         <section aria-label="글 요약" class="mb-10 p-5 sm:p-6 bg-[#f5f5f2] border border-stone-200 rounded-md">
           <p class="text-xs font-semibold text-stone-700 mb-3">미리 보기</p>
           <ul class="space-y-2 text-sm text-stone-700 leading-relaxed list-disc pl-4">${summaryHtml}</ul>
         </section>
-        <div class="post-prose">${article.content}</div>
+        <div class="post-prose">${enhancedHtml}</div>
         ${
           faqHtml
             ? `<section aria-label="자주 헷갈리는 부분" class="mt-14 pt-8 border-t border-stone-200"><h2 class="font-serif text-xl font-bold text-stone-900 mb-6">자주 헷갈리는 부분</h2><dl class="space-y-6">${faqHtml}</dl></section>`
@@ -225,6 +240,8 @@ export function getServerSideProps(
       </article>
     `;
 
+    const ogImageUrl = media ? `${baseUrl}${media.thumbnail.src}` : undefined;
+
     return {
       pageType: "post",
       statusCode: 200,
@@ -236,18 +253,20 @@ export function getServerSideProps(
         description: (article.summary[0] || BLOG_DESC).slice(0, 155),
         canonical: pageUrl,
         ogType: "article",
+        ogImage: ogImageUrl,
       },
       jsonLd: {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
         headline: article.title,
         description: article.summary[0] || "",
+        ...(ogImageUrl ? { image: ogImageUrl } : {}),
         datePublished: article.publishedAt,
         dateModified: article.date,
         inLanguage: "ko-KR",
         author: {
           "@type": "Person",
-          name: article.author || "집구",
+          name: article.author || "박지훈",
         },
         mainEntityOfPage: pageUrl,
       },
@@ -307,16 +326,23 @@ export function getServerSideProps(
       targetCategory === "전체" ? "" : `/category/${categoryToSlug(targetCategory)}`;
     const pageUrl = `${baseUrl}${catSlug || "/"}`;
     const listHtml = filtered
-      .map(
-        (a) => `
+      .map((a) => {
+        const m = getArticleMedia(a.id);
+        const thumbHtml = m
+          ? `<div class="w-28 h-20 sm:w-40 sm:h-[104px] rounded-md overflow-hidden border border-stone-200 bg-[#f7f6f2] shrink-0 mt-1"><img src="${htmlEscape(m.thumbnail.src)}" alt="${htmlEscape(m.thumbnail.alt)}" width="160" height="104" loading="lazy" referrerpolicy="no-referrer" class="w-full h-full object-cover" /></div>`
+          : "";
+        return `
         <li class="py-7">
-          <a href="/post/${encodeURIComponent(a.slug)}" class="block space-y-2">
-            <div class="text-xs text-stone-500"><time datetime="${a.publishedAt}">${formatDate(a.publishedAt)}</time> · ${htmlEscape(a.category)} · ${htmlEscape(a.readTime)}</div>
-            <h2 class="font-serif text-lg sm:text-[1.25rem] font-bold text-stone-900">${htmlEscape(a.title)}</h2>
-            <p class="text-sm text-stone-600 leading-relaxed">${htmlEscape(a.summary[0])}</p>
+          <a href="/post/${encodeURIComponent(a.slug)}" class="flex items-start justify-between gap-4 sm:gap-6">
+            <div class="min-w-0 flex-1 space-y-2">
+              <div class="text-xs text-stone-500"><time datetime="${a.publishedAt}">${formatDate(a.publishedAt)}</time> · ${htmlEscape(a.category)} · ${htmlEscape(a.readTime)}</div>
+              <h2 class="font-serif text-lg sm:text-[1.22rem] font-bold text-stone-900">${htmlEscape(a.title)}</h2>
+              <p class="text-sm text-stone-600 leading-relaxed">${htmlEscape(a.summary[0])}</p>
+            </div>
+            ${thumbHtml}
           </a>
-        </li>`
-      )
+        </li>`;
+      })
       .join("");
 
     return {
@@ -349,7 +375,7 @@ export function getServerSideProps(
     const mainHtml = `
       <article class="max-w-[680px] mx-auto space-y-6">
         <h1 class="font-serif text-2xl sm:text-3xl font-bold text-stone-900 pb-6 border-b border-stone-200">소개</h1>
-        <p class="text-[0.98rem] text-stone-700 leading-[1.88]">안녕하세요. ${BLOG_NAME}(zip9.kr)은 혼자 살며 여러 번 이사를 다니고, 낡은 집을 직접 관리하면서 알게 된 크고 작은 생활 정보를 차곡차곡 적어 두는 개인 블로그입니다.</p>
+        <p class="text-[0.98rem] text-stone-700 leading-[1.88]">안녕하세요. ${BLOG_NAME}(zip9.kr)는 혼자 살며 여러 번 이사를 다니고, 낡은 집을 직접 관리하면서 알게 된 크고 작은 생활 정보를 차곡차곡 적어 두는 개인 블로그입니다.</p>
         <p class="text-[0.98rem] text-stone-700 leading-[1.88]">이사할 때마다 헷갈렸던 사다리차와 엘리베이터 선택, 공과금 정산, 대형 폐기물 버리는 순서부터 겨울철 결로·동파 예방, 욕실 실리콘 보수, 싱크대 배수구 관리처럼 살다 보면 한 번씩 꼭 찾아보게 되는 주제들을 정리하고 있습니다.</p>
         <p class="text-[0.98rem] text-stone-700 leading-[1.88]">전문 업체나 기관이 운영하는 사이트가 아니라 개인이 일상에서 직접 찾아보고 정리한 기록이므로, 모든 글은 참고용으로 편하게 읽어주시면 좋겠습니다. 연락처: ${CONTACT_EMAIL}</p>
       </article>
@@ -411,7 +437,7 @@ export function getServerSideProps(
     const mainHtml = `
       <article class="max-w-[680px] mx-auto space-y-6">
         <h1 class="font-serif text-2xl sm:text-3xl font-bold text-stone-900 pb-6 border-b border-stone-200">개인정보처리방침</h1>
-        <p class="text-[0.95rem] text-stone-700 leading-[1.85]">${BLOG_NAME}(https://zip9.kr)은 별도의 회원가입 기능이 없는 개인 블로그이며 방문자의 개인정보를 직접 수집하지 않습니다.</p>
+        <p class="text-[0.95rem] text-stone-700 leading-[1.85]">${BLOG_NAME}(https://zip9.kr)는 별도의 회원가입 기능이 없는 개인 블로그이며 방문자의 개인정보를 직접 수집하지 않습니다.</p>
         <p class="text-[0.95rem] text-stone-700 leading-[1.85]">본 블로그는 Google AdSense 광고를 게재할 수 있으며, Google 등 제3자 광고 사업자는 쿠키를 사용하여 방문 기록 기반의 맞춤 광고를 표시할 수 있습니다. 사용자는 Google 광고 설정(https://adssettings.google.com/) 또는 브라우저 설정에서 쿠키 사용을 거부할 수 있습니다.</p>
         <p class="text-[0.95rem] text-stone-700 leading-[1.85]">문의 이메일: ${CONTACT_EMAIL}</p>
       </article>
@@ -442,16 +468,23 @@ export function getServerSideProps(
   // 5. Home Page (/)
   const homeListHtml = activeArticles
     .slice(0, 10)
-    .map(
-      (a) => `
+    .map((a) => {
+      const m = getArticleMedia(a.id);
+      const thumbHtml = m
+        ? `<div class="w-28 h-20 sm:w-40 sm:h-[104px] rounded-md overflow-hidden border border-stone-200 bg-[#f7f6f2] shrink-0 mt-1"><img src="${htmlEscape(m.thumbnail.src)}" alt="${htmlEscape(m.thumbnail.alt)}" width="160" height="104" loading="lazy" referrerpolicy="no-referrer" class="w-full h-full object-cover" /></div>`
+        : "";
+      return `
       <li class="py-7">
-        <a href="/post/${encodeURIComponent(a.slug)}" class="block space-y-2">
-          <div class="text-xs text-stone-500"><time datetime="${a.publishedAt}">${formatDate(a.publishedAt)}</time> · ${htmlEscape(a.category)} · ${htmlEscape(a.readTime)}</div>
-          <h2 class="font-serif text-lg sm:text-[1.25rem] font-bold text-stone-900">${htmlEscape(a.title)}</h2>
-          <p class="text-sm text-stone-600 leading-relaxed">${htmlEscape(a.summary[0])}</p>
+        <a href="/post/${encodeURIComponent(a.slug)}" class="flex items-start justify-between gap-4 sm:gap-6">
+          <div class="min-w-0 flex-1 space-y-2">
+            <div class="text-xs text-stone-500"><time datetime="${a.publishedAt}">${formatDate(a.publishedAt)}</time> · ${htmlEscape(a.category)} · ${htmlEscape(a.readTime)}</div>
+            <h2 class="font-serif text-lg sm:text-[1.22rem] font-bold text-stone-900">${htmlEscape(a.title)}</h2>
+            <p class="text-sm text-stone-600 leading-relaxed">${htmlEscape(a.summary[0])}</p>
+          </div>
+          ${thumbHtml}
         </a>
-      </li>`
-    )
+      </li>`;
+    })
     .join("");
 
   const categoryNavHtml = BLOG_CATEGORIES.map(
