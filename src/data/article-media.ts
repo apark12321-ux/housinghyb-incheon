@@ -1,3 +1,5 @@
+import { MEDIA_MAP_DEC } from "./article-media-dec";
+
 export interface ArticleImageItem {
   src: string;
   alt: string;
@@ -689,6 +691,99 @@ const MEDIA_MAP: Record<string, ArticleMedia> = {
       },
     ],
   },
+  "manual-35": {
+    thumbnail: {
+      src: "/images/photos/draft-weatherstrip-seal.jpg",
+      alt: "미닫이 창틀 레일에 깔끔하게 시공된 문풍지와 모헤어 방풍털",
+    },
+    heroPhoto: {
+      src: "/images/photos/draft-weatherstrip-seal.jpg",
+      alt: "아파트 창문 프레임에 새 모헤어와 방풍 실링을 시공한 모습",
+      caption: "창문과 현관문 틈새 폭에 맞춰 문풍지와 모헤어를 교체하면 겨울철 외풍과 난방 손실을 크게 줄일 수 있습니다.",
+    },
+    diagrams: [
+      {
+        src: "/images/guides/manual-35-1.svg",
+        alt: "현관문·창틀 외풍 유입 지점과 D형·E형·모헤어 문풍지 단면 선택도",
+        caption: "외풍 유입 주요 지점과 틈새 두께별 D형·E형·실리콘·모헤어 선택 기준",
+      },
+      {
+        src: "/images/guides/manual-35-2.svg",
+        alt: "알코올 탈지부터 드라이기 예열 압착까지 문풍지 시공 4단계",
+        caption: "겨울철에도 떨어지지 않도록 유지하는 문풍지·모헤어 시공 4단계",
+      },
+    ],
+  },
+  "manual-36": {
+    thumbnail: {
+      src: "/images/photos/winter-moving-room.jpg",
+      alt: "겨울 햇살이 드는 아파트 거실에 놓인 이사 박스와 전원 대기 중인 가전제품",
+    },
+    heroPhoto: {
+      src: "/images/photos/winter-moving-room.jpg",
+      alt: "겨울 이사 당일 반입 후 상온 적응 중인 TV와 가전, 정리된 이사 박스",
+      caption: "영하 날씨에 운송된 전자제품은 내부 결로가 마를 수 있도록 최소 2~3시간 상온에 둔 뒤 전원을 연결해야 안전합니다.",
+    },
+    diagrams: [
+      {
+        src: "/images/guides/manual-36-1.svg",
+        alt: "영하 운송 후 실내 반입 시 전자제품 내부 결로 발생 및 2~3시간 안정화 원리",
+        caption: "영하에서 실내로 옮긴 가전의 결로 쇼트 원인과 보일러 외출 모드 유지 기준",
+      },
+      {
+        src: "/images/guides/manual-36-2.svg",
+        alt: "세탁기 잔수 제거부터 입주 당일 가전 전원 점검까지 겨울 이사 4단계",
+        caption: "이사 전날 잔수 배출부터 당일 빙판길·난방·전원 확인까지 4단계 체크리스트",
+      },
+    ],
+  },
+  "manual-37": {
+    thumbnail: {
+      src: "/images/photos/boiler-thermostat-wall.jpg",
+      alt: "거실 벽면에 설치되어 22도로 설정된 가정용 보일러 온도 조절기",
+    },
+    heroPhoto: {
+      src: "/images/photos/boiler-thermostat-wall.jpg",
+      alt: "겨울철 적정 실내 온도로 맞춰진 아파트 벽면 보일러 조절기",
+      caption: "집의 단열 상태에 맞춰 실내온도 모드와 온돌 모드를 구분해 쓰고, 짧은 외출 시에는 2~3℃만 낮춰두는 편이 난방비 절감에 유리합니다.",
+    },
+    diagrams: [
+      {
+        src: "/images/guides/manual-37-1.svg",
+        alt: "보일러 실내온도 모드(20~22도)와 온돌 난방수 모드(50~60도) 비교도",
+        caption: "주거 형태와 외풍 여부에 따른 실내온도 모드 vs 온돌(난방수) 모드 선택 기준",
+      },
+      {
+        src: "/images/guides/manual-37-2.svg",
+        alt: "재실·단기 외출·장기 외출 상황별 겨울철 보일러 설정 4단계",
+        caption: "외출 시간과 한파 여부에 따른 보일러 온도·분배기 밸브 운용 4단계",
+      },
+    ],
+  },
+  "manual-38": {
+    thumbnail: {
+      src: "/images/photos/home-wifi-router.jpg",
+      alt: "거실 원목 선반 위에 개방 배치되어 벽면 랜포트에 연결된 와이파이 공유기",
+    },
+    heroPhoto: {
+      src: "/images/photos/home-wifi-router.jpg",
+      alt: "거실 벽면 랜포트에 깔끔하게 연결해 선반 위에 올려둔 와이파이 공유기",
+      caption: "공유기를 신발장 철제 단자함 밖으로 꺼내 거실 중앙 선반에 배치하면 벽체 차폐를 줄여 방마다 안정적인 속도를 얻을 수 있습니다.",
+    },
+    diagrams: [
+      {
+        src: "/images/guides/manual-38-1.svg",
+        alt: "신발장 통신 단자함에서 거실·각 방 벽면 랜포트로 연결되는 배선 및 공유기 위치도",
+        caption: "세대 통신 단자함 배선 구조와 전파 손실을 줄이는 공유기 중앙 개방 배치",
+      },
+      {
+        src: "/images/guides/manual-38-2.svg",
+        alt: "이사 2주 전 인터넷 이전 예약부터 공유기 위치 최적화까지 4단계",
+        caption: "대칭형 회선 조회·장비 회수·벽면 포트 확인·공유기 최적화 4단계 순서",
+      },
+    ],
+  },
+  ...MEDIA_MAP_DEC,
 };
 
 function escapeAttr(s: string): string {

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="냉장고 비우기 일정과 도착 후 재가동 대기 시간 기준">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#eceae4" stroke-width="0.8"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2f5d50"/>
+    </marker>
+    <marker id="arrowWarn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+  </defs>
+  <rect width="800" height="450" fill="#f7f6f2"/>
+  <rect x="20" y="20" width="760" height="410" rx="8" fill="#ffffff" stroke="#e5e2dc" stroke-width="1.2"/>
+  <rect x="20" y="20" width="760" height="62" rx="8" fill="#faf9f6"/>
+  <line x1="20" y1="82" x2="780" y2="82" stroke="#e5e2dc" stroke-width="1"/>
+  <rect x="40" y="34" width="6" height="34" rx="2" fill="#2f5d50"/>
+  <text x="58" y="48" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#2f5d50" letter-spacing="0.04em">이사 전 · 냉장고 준비</text>
+  <text x="58" y="70" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" font-weight="700" fill="#1c1917">냉장고 비우기 일정과 도착 후 재가동 대기 시간 기준</text>
+  <g>
+    <rect x="44" y="102" width="420" height="278" rx="8" fill="url(#grid)" stroke="#e5e2dc" stroke-width="1.2"/>
+    <g transform="translate(44, 102)">
+    <rect x="34" y="44" width="110" height="174" rx="7" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+    <text x="89" y="68" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#1c1917">D-7 ~ D-3</text>
+    <text x="89" y="98" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#1c1917">냉동실 재고 소진</text>
+    <text x="89" y="122" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#57534e">장보기 중단·소분</text>
+    <text x="89" y="146" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#57534e">개봉 소스·유통기한</text>
+    <text x="89" y="164" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#57534e">지난 식재료 처분</text>
+    <rect x="48" y="182" width="82" height="24" rx="4" fill="#e2e8f0"/>
+    <text x="89" y="198" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="9.5" font-weight="700" fill="#334155">아이스팩 얼려두기</text>
+
+    <rect x="156" y="44" width="110" height="174" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="211" y="68" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#92400e">이사 전날 밤</text>
+    <text x="211" y="98" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" font-weight="700" fill="#1c1917">선반·서랍 물세척</text>
+    <text x="211" y="122" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#57534e">아이스박스 미리 준비</text>
+    <text x="211" y="146" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#57534e">물받이·성애 점검</text>
+    <rect x="170" y="182" width="82" height="24" rx="4" fill="#fde68a"/>
+    <text x="211" y="198" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="9.5" font-weight="700" fill="#92400e">당일 아침 코드 분리</text>
+
+    <rect x="278" y="44" width="110" height="174" rx="7" fill="#f5f8f6" stroke="#2f5d50" stroke-width="1.5"/>
+    <text x="333" y="68" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="700" fill="#2f5d50">도착 후 재가동</text>
+    <text x="333" y="98" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" font-weight="700" fill="#1c1917">수평 배치 확인</text>
+    <text x="333" y="122" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#57534e">컴프레서 오일 안정</text>
+    <text x="333" y="146" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10.5" font-weight="700" fill="#2f5d50">2~4시간 대기 후</text>
+    <text x="333" y="164" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="10" fill="#57534e">전원 연결 권장</text>
+    <rect x="292" y="182" width="82" height="24" rx="4" fill="#2f5d50"/>
+    <text x="333" y="198" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">냉기 확인 후 수납</text>
+
+    <text x="210" y="252" text-anchor="middle" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="700" fill="#1c1917">냉동식품은 아이스박스 바닥·위쪽에 아이스팩을 겹쳐 빈틈없이 채워 이동</text>
+  </g>
+    
+        <rect x="482" y="122" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="122" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="143" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">D-7 ~ D-3</text>
+        <text x="498" y="162" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">장보기 중단 · 냉동실 재고 소비 및 아이스팩 냉동</text>
+      
+        <rect x="482" y="184" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="184" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="205" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">전날 저녁 ~ 당일</text>
+        <text x="498" y="224" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">선반 분리 세척 · 상차 3~4시간 전 전원 코드 분리</text>
+      
+        <rect x="482" y="246" width="272" height="52" rx="6" fill="#f5f8f6" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="246" width="4" height="52" rx="2" fill="#2f5d50"/>
+        <text x="498" y="267" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">냉동식품 보냉법</text>
+        <text x="498" y="286" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">아이스박스 바닥·상단 아이스팩 샌드위치 배치</text>
+      
+        <rect x="482" y="308" width="272" height="52" rx="6" fill="#fffbeb" stroke="#e5e2dc" stroke-width="1"/>
+        <rect x="482" y="308" width="4" height="52" rx="2" fill="#b45309"/>
+        <text x="498" y="329" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="12.5" font-weight="700" fill="#1c1917">도착 후 재가동</text>
+        <text x="498" y="348" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#57534e">수평 설치 후 2~4시간 대기 뒤 전원 연결 권장</text>
+      
+    <text x="482" y="376" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" font-weight="600" fill="#2f5d50">냉장고 도어 테이프 고정은 자국 남지 않는 종이·마스킹 테이프 사용</text>
+  </g>
+  <line x1="40" y1="396" x2="760" y2="396" stroke="#eeece6" stroke-width="1"/>
+  <text x="40" y="416" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11.5" fill="#78716c">이동 중 기울어진 냉장고를 도착 즉시 켜면 컴프레서 오일이 안정되지 않아 소음이나 고장 원인이 됩니다.</text>
+  <text x="760" y="416" text-anchor="end" font-family="'Pretendard Variable','Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="11" font-weight="600" fill="#a8a29e">이사·집관리 노트</text>
+</svg>

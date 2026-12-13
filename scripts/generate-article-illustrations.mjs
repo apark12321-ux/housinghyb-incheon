@@ -8,14 +8,16 @@ import {
 } from "./illustrations/svg-shell.mjs";
 import { DRAWINGS_A } from "./illustrations/drawings-a.mjs";
 import { DRAWINGS_B } from "./illustrations/drawings-b.mjs";
+import { DRAWINGS_C } from "./illustrations/drawings-c.mjs";
 import { SPECS_A } from "./illustrations/specs-a.mjs";
 import { SPECS_B } from "./illustrations/specs-b.mjs";
+import { SPECS_C } from "./illustrations/specs-c.mjs";
 
 const outDir = path.join(process.cwd(), "public", "images", "guides");
 fs.mkdirSync(outDir, { recursive: true });
 
-const ALL_DRAWINGS = { ...DRAWINGS_A, ...DRAWINGS_B };
-const ALL_SPECS = { ...SPECS_A, ...SPECS_B };
+const ALL_DRAWINGS = { ...DRAWINGS_A, ...DRAWINGS_B, ...DRAWINGS_C };
+const ALL_SPECS = { ...SPECS_A, ...SPECS_B, ...SPECS_C };
 
 let count = 0;
 for (const [id, spec] of Object.entries(ALL_SPECS)) {

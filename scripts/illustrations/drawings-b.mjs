@@ -330,4 +330,96 @@ export const DRAWINGS_B = {
     <rect x="288" y="164" width="28" height="48" fill="#cbd5e1" stroke="#475569"/>
     <text x="210" y="256" text-anchor="middle" font-family="${F}" font-size="11" font-weight="700" fill="#1c1917">결합 후 아래로 당겨 빠짐 점검 → 수도 개방 후 마른 휴지로 누수 확인</text>
   `,
+
+  // manual-35: 현관문·창틀 외풍 유입 3대 지점 & 문풍지·모헤어 단면
+  "manual-35": `
+    <rect x="34" y="34" width="166" height="190" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+    <rect x="52" y="50" width="130" height="148" rx="3" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="117" y1="50" x2="117" y2="198" stroke="#2f5d50" stroke-width="5"/>
+    <line x1="52" y1="198" x2="182" y2="198" stroke="#b45309" stroke-width="6"/>
+    <text x="117" y="106" text-anchor="middle" font-family="${F}" font-size="11" font-weight="700" fill="#2f5d50">① 창문 중앙 맞물림</text>
+    <text x="117" y="124" text-anchor="middle" font-family="${F}" font-size="10" fill="#57534e">풍지판·모헤어 보강</text>
+    <text x="117" y="216" text-anchor="middle" font-family="${F}" font-size="10.5" font-weight="700" fill="#b45309">② 하단 틈새 실리콘 막이</text>
+
+    <rect x="218" y="34" width="170" height="190" rx="6" fill="#fafaf8" stroke="#2f5d50" stroke-width="1.5"/>
+    <text x="303" y="58" text-anchor="middle" font-family="${F}" font-size="11.5" font-weight="700" fill="#1c1917">틈새별 문풍지 단면 선택</text>
+    <rect x="234" y="74" width="138" height="38" rx="4" fill="#e8f0ed" stroke="#2f5d50"/>
+    <text x="303" y="92" text-anchor="middle" font-family="${F}" font-size="11" font-weight="700" fill="#2f5d50">D형 고무 (3~5mm 틈)</text>
+    <text x="303" y="106" text-anchor="middle" font-family="${F}" font-size="9.5" fill="#44403c">현관문·여닫이 테두리</text>
+    <rect x="234" y="122" width="138" height="38" rx="4" fill="#e0ecff" stroke="#1e40af"/>
+    <text x="303" y="140" text-anchor="middle" font-family="${F}" font-size="11" font-weight="700" fill="#1e3a8a">E형 (2~3mm 좁은 틈)</text>
+    <text x="303" y="154" text-anchor="middle" font-family="${F}" font-size="9.5" fill="#44403c">문 걸림 적은 얇은 실링</text>
+    <rect x="234" y="170" width="138" height="38" rx="4" fill="#fef3c7" stroke="#b45309"/>
+    <text x="303" y="188" text-anchor="middle" font-family="${F}" font-size="11" font-weight="700" fill="#92400e">모헤어 (미닫이 레일)</text>
+    <text x="303" y="202" text-anchor="middle" font-family="${F}" font-size="9.5" fill="#44403c">창틀 홈 폭·털 높이 맞춤</text>
+    <text x="210" y="256" text-anchor="middle" font-family="${F}" font-size="11" font-weight="700" fill="#1c1917">부착 전 알코올 탈지 + 드라이기 약풍 예열 시 겨울철 접착력 2배 유지</text>
+  `,
+
+  // manual-36: 겨울철 이사 전자제품 결로 안정화 & 보일러 동파 차단
+  "manual-36": `
+    <rect x="30" y="42" width="112" height="156" rx="7" fill="#dbeafe" stroke="#1e40af" stroke-width="1.6"/>
+    <text x="86" y="70" text-anchor="middle" font-family="${F}" font-size="11.5" font-weight="700" fill="#1e3a8a">영하 운송 (-5℃)</text>
+    <rect x="52" y="88" width="68" height="58" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1.5"/>
+    <text x="86" y="121" text-anchor="middle" font-family="${F}" font-size="10.5" font-weight="700" fill="#334155">TV · PC · 가전</text>
+    <text x="86" y="174" text-anchor="middle" font-family="${F}" font-size="10" fill="#1e40af">기판·부품 급랭 상태</text>
+
+    <line x1="146" y1="120" x2="176" y2="120" stroke="#2f5d50" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+    <rect x="180" y="42" width="210" height="156" rx="7" fill="#fff7ed" stroke="#b45309" stroke-width="1.6"/>
+    <text x="285" y="70" text-anchor="middle" font-family="${F}" font-size="12" font-weight="700" fill="#9a3412">따뜻한 새집 반입 (20℃)</text>
+    <rect x="198" y="84" width="174" height="44" rx="5" fill="#fef2f2" stroke="#b91c1c"/>
+    <text x="285" y="103" text-anchor="middle" font-family="${F}" font-size="10.5" font-weight="700" fill="#b91c1c">즉시 전원 ON → 내부 결로 쇼트!</text>
+    <text x="285" y="119" text-anchor="middle" font-family="${F}" font-size="9.5" fill="#7f1d1d">차가운 기판에 수증기 응결 위험</text>
+    <rect x="198" y="138" width="174" height="44" rx="5" fill="#d1fae5" stroke="#2f5d50"/>
+    <text x="285" y="157" text-anchor="middle" font-family="${F}" font-size="10.5" font-weight="700" fill="#1f443a">2~3시간 상온 방치 후 전원 연결</text>
+    <text x="285" y="173" text-anchor="middle" font-family="${F}" font-size="9.5" fill="#2f5d50">냉장고는 오일 안정화 포함 3시간+</text>
+    <text x="210" y="236" text-anchor="middle" font-family="${F}" font-size="11" font-weight="700" fill="#1c1917">전출집·전입집 모두 보일러 '외출 모드' 유지 (완전 차단 시 배관 동파)</text>
+    <text x="210" y="256" text-anchor="middle" font-family="${F}" font-size="10" fill="#57534e">눈·빙판길 예보 시 아파트 주차면 염화칼슘·사다리차 미끄럼 사전 확인</text>
+  `,
+
+  // manual-37: 보일러 실내온도 모드 vs 온돌(난방수) 모드 작동 원리
+  "manual-37": `
+    <rect x="30" y="38" width="172" height="178" rx="8" fill="#e8f0ed" stroke="#2f5d50" stroke-width="1.6"/>
+    <text x="116" y="64" text-anchor="middle" font-family="${F}" font-size="12.5" font-weight="700" fill="#2f5d50">실내온도 모드</text>
+    <rect x="58" y="80" width="116" height="46" rx="5" fill="#ffffff" stroke="#2f5d50"/>
+    <text x="116" y="102" text-anchor="middle" font-family="${F}" font-size="13" font-weight="700" fill="#1c1917">20 ~ 22℃</text>
+    <text x="116" y="118" text-anchor="middle" font-family="${F}" font-size="9.5" fill="#57534e">조절기 주변 공기 측정</text>
+    <text x="116" y="150" text-anchor="middle" font-family="${F}" font-size="10.5" font-weight="600" fill="#1f443a">추천: 단열 좋은 신축 아파트</text>
+    <text x="116" y="170" text-anchor="middle" font-family="${F}" font-size="10" fill="#57534e">외풍 심한 집은 과가동 주의</text>
+    <text x="116" y="192" text-anchor="middle" font-family="${F}" font-size="10" fill="#2f5d50">단기 외출 시 2~3℃ 낮춤</text>
+
+    <rect x="218" y="38" width="172" height="178" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+    <text x="304" y="64" text-anchor="middle" font-family="${F}" font-size="12.5" font-weight="700" fill="#92400e">온돌 (난방수) 모드</text>
+    <rect x="246" y="80" width="116" height="46" rx="5" fill="#ffffff" stroke="#d97706"/>
+    <text x="304" y="102" text-anchor="middle" font-family="${F}" font-size="13" font-weight="700" fill="#1c1917">50 ~ 60℃</text>
+    <text x="304" y="118" text-anchor="middle" font-family="${F}" font-size="9.5" fill="#57534e">바닥 배관 물 온도 기준</text>
+    <text x="304" y="150" text-anchor="middle" font-family="${F}" font-size="10.5" font-weight="600" fill="#78350f">추천: 외풍 심한 구축·빌라</text>
+    <text x="304" y="170" text-anchor="middle" font-family="${F}" font-size="10" fill="#57534e">조절기 위치·외풍 영향 적음</text>
+    <text x="304" y="192" text-anchor="middle" font-family="${F}" font-size="10" fill="#b45309">바닥 온기 일정 유지 유리</text>
+    <text x="210" y="250" text-anchor="middle" font-family="${F}" font-size="11" font-weight="700" fill="#1c1917">8시간 이내 외출은 전원 OFF 대신 현재 온도보다 2~3℃ 낮추는 편이 경제적</text>
+  `,
+
+  // manual-38: 세대 통신 단자함 → 각 방 벽면 LAN 배선 & 공유기 중앙 배치
+  "manual-38": `
+    <rect x="28" y="54" width="98" height="134" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="1.8"/>
+    <text x="77" y="78" text-anchor="middle" font-family="${F}" font-size="11" font-weight="700" fill="#1c1917">신발장 단자함</text>
+    <rect x="44" y="92" width="66" height="24" rx="3" fill="#2f5d50"/>
+    <text x="77" y="108" text-anchor="middle" font-family="${F}" font-size="9.5" font-weight="700" fill="#fff">광모뎀/허브</text>
+    <rect x="44" y="128" width="66" height="44" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+    <text x="77" y="147" text-anchor="middle" font-family="${F}" font-size="9.5" fill="#475569">거실 · 안방</text>
+    <text x="77" y="162" text-anchor="middle" font-family="${F}" font-size="9.5" fill="#475569">방1 · 방2 포트</text>
+
+    <line x1="126" y1="104" x2="178" y2="104" stroke="#2f5d50" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <line x1="126" y1="150" x2="178" y2="172" stroke="#1e40af" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+
+    <rect x="184" y="42" width="206" height="168" rx="8" fill="#fafaf8" stroke="#2f5d50" stroke-width="1.6"/>
+    <text x="287" y="66" text-anchor="middle" font-family="${F}" font-size="11.5" font-weight="700" fill="#2f5d50">거실 중앙 · 개방 선반 (지상 1~1.5m)</text>
+    <circle cx="287" cy="124" r="42" fill="#d1fae5" opacity="0.45"/>
+    <circle cx="287" cy="124" r="24" fill="#d1fae5" opacity="0.8"/>
+    <rect x="271" y="112" width="32" height="24" rx="4" fill="#2f5d50"/>
+    <text x="287" y="128" text-anchor="middle" font-family="${F}" font-size="9.5" font-weight="700" fill="#ffffff">공유기</text>
+    <text x="287" y="182" text-anchor="middle" font-family="${F}" font-size="10" fill="#44403c">철제 단자함·TV 뒤 밀폐 시 신호 50%↓</text>
+    <text x="287" y="198" text-anchor="middle" font-family="${F}" font-size="10" font-weight="700" fill="#b45309">안방·끝방 약하면 메시(Mesh) 증설</text>
+    <text x="210" y="250" text-anchor="middle" font-family="${F}" font-size="11" font-weight="700" fill="#1c1917">이사 1~2주 전 통신사 이전 예약 · 벽면 랜포트 활성화 여부 당일 확인</text>
+  `,
 };

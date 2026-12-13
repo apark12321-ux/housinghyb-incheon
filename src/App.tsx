@@ -84,12 +84,31 @@ function resolveArticleSlug(pathname: string): string | null {
 export default function App() {
   const initialData = useMemo(() => getInitialServerData(), []);
 
+  const [publishTick, setPublishTick] = useState(0);
+
+  useEffect(() => {
+    const refreshSchedule = () => setPublishTick((t) => t + 1);
+    const intervalId = window.setInterval(refreshSchedule, 5 * 60 * 1000);
+    const onVisibility = () => {
+      if (document.visibilityState === "visible") {
+        refreshSchedule();
+      }
+    };
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => {
+      window.clearInterval(intervalId);
+      document.removeEventListener("visibilitychange", onVisibility);
+    };
+  }, []);
+
   const articles = useMemo<ManualArticle[]>(() => {
-    if (initialData?.initialArticles && initialData.initialArticles.length > 0) {
-      return initialData.initialArticles;
+    const liveArticles = getActiveManualArticles();
+    const serverArticles = initialData?.initialArticles || [];
+    if (liveArticles.length >= serverArticles.length && liveArticles.length > 0) {
+      return liveArticles;
     }
-    return getActiveManualArticles();
-  }, [initialData]);
+    return serverArticles.length > 0 ? serverArticles : liveArticles;
+  }, [initialData, publishTick]);
 
   const [selectedCategory, setSelectedCategory] = useState<string>(() => {
     if (initialData?.initialState?.selectedCategory) {
